@@ -19,7 +19,6 @@ tagged_actions <- read_csv(file_csv) |>
     code = Row,
     duration_time_sec = Duration
   )
-View(tagged_actions)
 
 # Keep PP Shots
 pp_shots <- tagged_actions |>
@@ -31,14 +30,12 @@ pp_shots <- tagged_actions |>
     start_time_sec = start_time %% 60
   )
 # sort by time
-View(pp_shots)
 nrow(pp_shots)
 # 30 PP shots 
 
 # mark GOALS from pp shots 
 pp_goals <- tagged_actions |>
   filter(code == "W Goals")
-View(pp_goals)
 nrow(pp_goals)
 # 11 PP goals -- 10 goals actually
 
@@ -54,8 +51,6 @@ pp_shots <- pp_shots |>
     )
   ) |>
   ungroup()
-
-View(pp_shots)
 count(pp_shots, goal)
 # 10 goals, 20 non-goals 
 
@@ -99,6 +94,40 @@ pp_shots <- pp_shots |>
 count(pp_shots, advantage)
 # 7 shots on 6on5, 1 shot 7on6, 21 shots even, 1 penalty
 
+#-------------------
+# POSESSION ADVANTAGE
+#--------------------
+pp_advantage <- tagged_actions |>
+  filter(code %in% c("W 6/5", "W 7/6"))
+pp_penalties <- tagged_actions |>
+  filter(code == "W PENALTY")
+
+# add to the table
+pp_shots <- pp_shots |>
+  rowwise() |>
+  mutate(
+    advantage = case_when(
+      any( # Penalty shot 
+        start_time >= pp_penalties$end_time &
+          start_time - pp_penalties$end_time <= 15
+      ) ~ "penalty",
+      any( # 7 ON 6
+        pp_advantage$code == "W 7/6" &
+          pp_advantage$start_time <= end_time &
+          pp_advantage$end_time >= start_time
+      ) ~ "7v6",
+      any( # 6 ON 5
+        pp_advantage$code == "W 6/5" &
+          pp_advantage$start_time <= end_time &
+          pp_advantage$end_time >= start_time
+      ) ~ "6v5",
+      TRUE ~ "even"
+    )
+  ) |>
+  ungroup()
+count(pp_shots, advantage)
+# 5 shots on 6on5, 19 shots even, 2 penalties
+
 #---------------------
 # MANUAL CODING TABLE
 #---------------------
@@ -125,7 +154,7 @@ coding_sheet <- pp_shots |>
     
     shot_prep = if_else(
       advantage == "penalty",
-      "N/A",
+      "Pick-up & shot",
       NA_character_
     ),
     
@@ -137,7 +166,7 @@ coding_sheet <- pp_shots |>
     
     post_shot = if_else(
       advantage %in% c("6v5", "7v6"),
-      NA_character_,   # manually code Yes / No / Unsure
+      NA_character_,
       "N/A"
     ),
     
@@ -159,6 +188,7 @@ coding_sheet <- pp_shots |>
     notes = NA_character_
   ) |>
   
+  
   select(
     # Automatic from Sportscode
     game_id,
@@ -169,21 +199,22 @@ coding_sheet <- pp_shots |>
     start_time_sec,
     advantage,
     goal,
-    # Manually added
+    
+    # Manual coding 
     shooter,
-    center_shot,
     shot_zone,
-    shot_type,
-    shot_prep,
-    center_move,
     post_shot,
+    center_shot,
+    center_move,
+    shot_prep,
+    shot_type,
     target_loc,
     defense,
     shot_clock,
     result,
     notes
   )
-View(coding_sheet)
+
 nrow(coding_sheet)
 
 #-----------------------
@@ -216,16 +247,14 @@ center_options <- c(
   "Yes", "No", "Unsure", "N/A"
 )
 zone_options <- c(
-  "1", "2", "3", "4", "5", "6", "7", "8", "Unsure", "N/A"
+  "1", "2", "3", "4", "5", "6", "7", "8", "Half-court", "Unsure", "N/A"
 )
 shot_type_options <- c(
   "Direct", "Skip", "Lob", "Other", "Unsure"
 )
-
 shot_prep_options <- c(
-  "Catch and shot", "Quick", "Fake and shot", "Foul and shot", "Other", "N/A"
+  "Catch & Shot", "Quick", "Fake & Shot", "Foul & Shot", "Pick-Up & Shot", "Drive", "Other", "N/A"
 )
-
 center_move_options <- c(
   "Sweep", "Backhand", "Layout", "Step-Out", "Other", "Unsure", "N/A"
 )
@@ -233,10 +262,10 @@ post_shot_options <- c(
   "Yes", "No", "Unsure", "N/A"
 )
 target_loc_options <- c(
-  "GHL", "GCH", "GHR","GLL","GCL", "GLR", "Unsure"
+  "GHL", "GLL", "GHC", "GLC", "GHR", "GLR", "Unsure"
 )
 defense_options <- c(
-  "Open", "Pressured", "Unsure", "N/A"
+  "Open", "Pressured", "Dropped Back", "Unsure", "N/A"
 )
 result_options <- c(
   "Goal", "Goalie Save", "Field Block", "Miss", "Unsure"
@@ -248,30 +277,34 @@ writeData(
   x = coding_sheet
 )
 
-# 2nd sheet - value dictionary with titles and allowed values
+#-----------------------------------
+# LISTS SHEET - DROP DOWN DICTIONARY
+#-----------------------------------
+#  titles of the columns 
 writeData(wb, "Lists", "Shooter", startCol = 1, startRow = 1, colNames = FALSE)
-writeData(wb, "Lists", "Center Shot", startCol = 2, startRow = 1, colNames = FALSE)
-writeData(wb, "Lists", "Shot Zone", startCol = 3, startRow = 1, colNames = FALSE)
-writeData(wb, "Lists", "Shot Type", startCol = 4, startRow = 1, colNames = FALSE)
-writeData(wb, "Lists", "Shot Prep", startCol = 5, startRow = 1, colNames = FALSE)
-writeData(wb, "Lists", "Post Shot", startCol = 6, startRow = 1, colNames = FALSE)
-writeData(wb, "Lists", "Center Move", startCol = 7, startRow = 1, colNames = FALSE)
+writeData(wb, "Lists", "Shot Zone", startCol = 2, startRow = 1, colNames = FALSE)
+writeData(wb, "Lists", "Post Shot", startCol = 3, startRow = 1, colNames = FALSE)
+writeData(wb, "Lists", "Center Shot", startCol = 4, startRow = 1, colNames = FALSE)
+writeData(wb, "Lists", "Center Move", startCol = 5, startRow = 1, colNames = FALSE)
+writeData(wb, "Lists", "Shot Prep", startCol = 6, startRow = 1, colNames = FALSE)
+writeData(wb, "Lists", "Shot Type", startCol = 7, startRow = 1, colNames = FALSE)
 writeData(wb, "Lists", "Target Location", startCol = 8, startRow = 1, colNames = FALSE)
 writeData(wb, "Lists", "Defense", startCol = 9, startRow = 1, colNames = FALSE)
 writeData(wb, "Lists", "Result", startCol = 10, startRow = 1, colNames = FALSE)
 
-# define allowed values
+# values allowed
 writeData(wb, "Lists", roster_numbers, startCol = 1, startRow = 2, colNames = FALSE)
-writeData(wb, "Lists", center_options, startCol = 2, startRow = 2, colNames = FALSE)
-writeData(wb, "Lists", zone_options, startCol = 3, startRow = 2, colNames = FALSE)
-writeData(wb, "Lists", shot_type_options, startCol = 4, startRow = 2, colNames = FALSE)
-writeData(wb, "Lists", shot_prep_options, startCol = 5, startRow = 2, colNames = FALSE)
-writeData(wb, "Lists", post_shot_options, startCol = 6, startRow = 2, colNames = FALSE)
-writeData(wb, "Lists", center_move_options, startCol = 7, startRow = 2, colNames = FALSE)
+writeData(wb, "Lists", zone_options, startCol = 2, startRow = 2, colNames = FALSE)
+writeData(wb, "Lists", post_shot_options, startCol = 3, startRow = 2, colNames = FALSE)
+writeData(wb, "Lists", center_options, startCol = 4, startRow = 2, colNames = FALSE)
+writeData(wb, "Lists", center_move_options, startCol = 5, startRow = 2, colNames = FALSE)
+writeData(wb, "Lists", shot_prep_options, startCol = 6, startRow = 2, colNames = FALSE)
+writeData(wb, "Lists", shot_type_options, startCol = 7, startRow = 2, colNames = FALSE)
 writeData(wb, "Lists", target_loc_options, startCol = 8, startRow = 2, colNames = FALSE)
 writeData(wb, "Lists", defense_options, startCol = 9, startRow = 2, colNames = FALSE)
 writeData(wb, "Lists", result_options, startCol = 10, startRow = 2, colNames = FALSE)
-# Drop downs for some of the manual variables 
+
+# Last row for drop downs
 last_row <- nrow(coding_sheet) + 1
 
 # shooter drop down
@@ -284,64 +317,66 @@ dataValidation(
   value = paste0("'Lists'!$A$2:$A$", length(roster_numbers) +1)
 )
 
-# center shot drop down
+# shot zone drop down
 dataValidation(
   wb,
   "Shot Coding",
   cols = 10,
   rows = 2:last_row,
   type = "list",
-  value = "'Lists'!$B$2:$B$5"
-)
-
-# shot zone 
-dataValidation(
-  wb,
-  "Shot Coding",
-  cols = 11,
-  rows = 2:last_row,
-  type = "list",
-  value = "'Lists'!$C$2:$C$11"
-)
-
-# shot type
-dataValidation(
-  wb,
-  "Shot Coding",
-  cols = 12,
-  rows = 2:last_row,
-  type = "list",
-  value = "'Lists'!$D$2:$D$6"
-)
-
-# Shot prep
-dataValidation(
-  wb, "Shot Coding",
-  cols = 13,
-  rows = 2: last_row,
-  type = "list",
-  value = "'Lists'!$E$2:$E$7"
-)
-
-# center move drop down
-dataValidation(
-  wb,
-  "Shot Coding",
-  cols = 14,
-  rows = 2:last_row,
-  type = "list",
-  value = "'Lists'!$G$2:$G$8"
+  value = "'Lists'!$B$2:$B$12"
 )
 
 # post shot drop down
 dataValidation(
   wb,
   "Shot Coding",
+  cols = 11,
+  rows = 2:last_row,
+  type = "list",
+  value = "'Lists'!$C$2:$C$5"
+)
+
+# center shot drop down
+dataValidation(
+  wb,
+  "Shot Coding",
+  cols = 12,
+  rows = 2:last_row,
+  type = "list",
+  value = "'Lists'!$D$2:$D$5"
+)
+
+# center move drop down
+dataValidation(
+  wb,
+  "Shot Coding",
+  cols = 13,
+  rows = 2:last_row,
+  type = "list",
+  value = "'Lists'!$E$2:$E$8"
+)
+
+# shot prep drop down 
+dataValidation(
+  wb,
+  "Shot Coding",
+  cols = 14,
+  rows = 2:last_row,
+  type = "list",
+  value = "'Lists'!$F$2:$F$9"
+)
+
+# shot type drop down
+dataValidation(
+  wb,
+  "Shot Coding",
   cols = 15,
   rows = 2:last_row,
   type = "list",
-  value = "'Lists'!$F$2:$F$5"
+  value = "'Lists'!$G$2:$G$6"
 )
+
 
 # target location drop down
 dataValidation(
@@ -360,7 +395,7 @@ dataValidation(
   cols = 17,
   rows = 2:last_row,
   type = "list",
-  value = "'Lists'!$I$2:$I$5"
+  value = "'Lists'!$I$2:$I$6"
 )
 
 # result drop down

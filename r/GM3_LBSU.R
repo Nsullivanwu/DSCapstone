@@ -19,7 +19,6 @@ tagged_actions <- read_csv(file_csv) |>
     code = Row,
     duration_time_sec = Duration
   )
-View(tagged_actions)
 
 # Keep PP Shots
 pp_shots <- tagged_actions |>
@@ -31,14 +30,12 @@ pp_shots <- tagged_actions |>
     start_time_sec = start_time %% 60
   )
 # sort by time
-View(pp_shots)
 nrow(pp_shots)
 # 32 PP shots 
 
 # mark GOALS from pp shots 
 pp_goals <- tagged_actions |>
   filter(code == "W Goals")
-View(pp_goals)
 nrow(pp_goals)
 # 6 PP goals
 
@@ -55,7 +52,6 @@ pp_shots <- pp_shots |>
   ) |>
   ungroup()
 
-View(pp_shots)
 count(pp_shots, goal)
 # 6 goals, 26 non-goals 
 
@@ -64,7 +60,7 @@ count(pp_shots, goal)
 # POSESSION ADVANTAGE
 #--------------------
 pp_advantage <- tagged_actions |>
-  filter(code %in% c("W 6/5", "W 5/6", "W 7/6"))
+  filter(code %in% c("W 6/5", "W 7/6"))
 pp_penalties <- tagged_actions |>
   filter(code == "W PENALTY")
 
@@ -87,17 +83,12 @@ pp_shots <- pp_shots |>
           start_time >= pp_advantage$start_time &
           start_time <= pp_advantage$end_time
       ) ~ "6v5",
-      any(
-        pp_advantage$code == "W 5/6" &
-          start_time >= pp_advantage$start_time &
-          start_time <= pp_advantage$end_time
-      ) ~ "5v6",
       TRUE ~ "even"
     )
   ) |>
   ungroup()
 count(pp_shots, advantage)
-# 10 shots on 6on5, 1 shot 5on6 (??), 18 shots even, 2 penalties
+# 10 shots on 6on5, 1 shot 7on6, 19 shots even, 2 penalties
 
 #---------------------
 # MANUAL CODING TABLE
@@ -225,7 +216,7 @@ shot_type_options <- c(
   "Direct", "Skip", "Lob", "Other", "Unsure"
 )
 shot_prep_options <- c(
-  "Catch & Shot", "Quick", "Fake & Shot", "Foul & Shot", "Pick-Up & Shot", "Other", "N/A"
+  "Catch & Shot", "Quick", "Fake & Shot", "Foul & Shot", "Pick-Up & Shot", "Drive", "Other", "N/A"
 )
 center_move_options <- c(
   "Sweep", "Backhand", "Layout", "Step-Out", "Other", "Unsure", "N/A"
@@ -336,7 +327,7 @@ dataValidation(
   cols = 14,
   rows = 2:last_row,
   type = "list",
-  value = "'Lists'!$F$2:$F$8"
+  value = "'Lists'!$F$2:$F$9"
 )
 
 # shot type drop down
