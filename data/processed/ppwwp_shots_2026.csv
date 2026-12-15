@@ -1,0 +1,503 @@
+game_id,opponent,shot_id,start_time,start_time_min,start_time_sec,advantage,goal,shooter,shot_zone,post_shot,center_shot,center_move,shot_prep,shot_type,target_loc,defense,shot_clock,result,notes,official_goal,cage_side,shot_combo,pp_score,opp_score,win_loss,score_diff,opponent_rank,ranking_group
+GM1,UC San Diego,1,400.694084896327,6,40.6940848963275,even,1,11,7,N/A,Yes,Other,Quick,Lob,GLR,Pressured,10,Goal,NA,1,Near-side,Near-side Lob,13,14,L,-1,16,11-25
+GM1,UC San Diego,2,505.992041908997,8,25.9920419089971,even,0,2,5,N/A,No,N/A,Catch & Shot,Lob,GHL,Dropped Back,5,Miss,NA,0,Cross-cage,Cross-cage Lob,13,14,L,-1,16,11-25
+GM1,UC San Diego,3,737.691899219997,12,17.691899219997,6v5,0,6,1,No,N/A,N/A,Pick-Up & Shot,Direct,GHL,Dropped Back,NA,Goalie Save,NA,0,Near-side,Near-side Direct,13,14,L,-1,16,11-25
+GM1,UC San Diego,4,831.186013677667,13,51.1860136776675,6v5,0,21,5,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Goalie Save,NA,0,Near-side,Near-side Direct,13,14,L,-1,16,11-25
+GM1,UC San Diego,5,933.591675013,15,33.5916750129996,even,1,5,8,N/A,Yes,Step-Out,N/A,Skip,GLL,Pressured,1,Goal,NA,1,Near-side,Near-side Skip,13,14,L,-1,16,11-25
+GM1,UC San Diego,6,1189.396672695,19,49.3966726949959,even,0,11,7,N/A,Yes,Backhand,N/A,Lob,GHR,Pressured,NA,Miss,NA,0,Near-side,Near-side Lob,13,14,L,-1,16,11-25
+GM1,UC San Diego,7,1246.68794365166,20,46.6879436516606,6v5,1,11,8,Yes,N/A,N/A,Quick,Direct,GHC,Open,NA,Goal,NA,1,Center,NA,13,14,L,-1,16,11-25
+GM1,UC San Diego,8,1384.296742972,23,4.29674297199904,6v5,0,12,4,No,N/A,N/A,Catch & Shot,Skip,GLR,Dropped Back,15,Miss,NA,0,Near-side,Near-side Skip,13,14,L,-1,16,11-25
+GM1,UC San Diego,9,1403.39148534766,23,23.3914853476642,6v5,1,2,4,No,N/A,N/A,Catch & Shot,Direct,GLR,Dropped Back,21,Goal,NA,1,Near-side,Near-side Direct,13,14,L,-1,16,11-25
+GM1,UC San Diego,10,1675.492919222,27,55.4929192219979,penalty,0,2,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLR,N/A,NA,Miss,NA,0,N/A,NA,13,14,L,-1,16,11-25
+GM1,UC San Diego,11,2407.99516376433,40,7.9951637643330304,penalty,0,8,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GHL,N/A,NA,Miss,NA,0,N/A,NA,13,14,L,-1,16,11-25
+GM1,UC San Diego,12,2610.296342332,43,30.2963423319952,6v5,1,8,6,No,N/A,N/A,Catch & Shot,Direct,GLR,Dropped Back,10,Goal,NA,1,Near-side,Near-side Direct,13,14,L,-1,16,11-25
+GM1,UC San Diego,13,2703.79717033166,45,3.79717033165934,6v5,1,2,4,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,14,Goal,NA,1,Near-side,Near-side Direct,13,14,L,-1,16,11-25
+GM1,UC San Diego,14,2900.488568092,48,20.4885680920011,6v5,0,2,5,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,7,Goalie Save,NA,0,Near-side,Near-side Direct,13,14,L,-1,16,11-25
+GM1,UC San Diego,15,2997.59683372266,49,57.5968337226632,even,0,8,5,N/A,No,N/A,Catch & Shot,Skip,GLL,Dropped Back,13,Miss,NA,0,Cross-cage,Cross-cage Skip,13,14,L,-1,16,11-25
+GM1,UC San Diego,16,3166.19733734699,52,46.1973373469946,even,1,5,6,N/A,No,N/A,Drive,Skip,GLR,Open,29,Goal,NA,1,Near-side,Near-side Skip,13,14,L,-1,16,11-25
+GM1,UC San Diego,17,3287.19623422066,54,47.196234220661204,even,0,8,5,N/A,No,N/A,Catch & Shot,Direct,GHL,Dropped Back,8,Miss,NA,0,Cross-cage,Cross-cage Direct,13,14,L,-1,16,11-25
+GM1,UC San Diego,18,3301.391163263,55,1.39116326299563,even,0,14,4,N/A,No,N/A,Catch & Shot,Direct,GHL,Dropped Back,9,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,13,14,L,-1,16,11-25
+GM1,UC San Diego,19,3612.79685775733,60,12.796857757332,6v5,1,2,1,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,10,Goal,NA,1,Cross-cage,Cross-cage Direct,13,14,L,-1,16,11-25
+GM1,UC San Diego,20,3675.39957488167,61,15.3995748816678,even,0,11,7,N/A,Yes,Backhand,N/A,Direct,GHC,Pressured,10,Goalie Save,NA,0,Center,NA,13,14,L,-1,16,11-25
+GM1,UC San Diego,21,3711.49684417333,61,51.496844173329,6v5,1,2,2,No,N/A,N/A,Fake & Shot,Skip,GLR,Open,17,Goal,NA,1,Cross-cage,Cross-cage Skip,13,14,L,-1,16,11-25
+GM1,UC San Diego,22,3880.59587925666,64,40.5958792566607,even,1,2,8,N/A,No,N/A,Drive,Direct,GHR,Open,23,Goal,NA,1,Cross-cage,Cross-cage Direct,13,14,L,-1,16,11-25
+GM1,UC San Diego,23,4043.695419169,67,23.6954191690033,6v5,1,12,8,Yes,N/A,N/A,Pick-Up & Shot,Skip,GLC,Dropped Back,5,Goal,NA,1,Center,NA,13,14,L,-1,16,11-25
+GM1,UC San Diego,24,4155.29730071033,69,15.2973007103319,even,1,6,5,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,10,Goal,NA,1,Near-side,Near-side Direct,13,14,L,-1,16,11-25
+GM1,UC San Diego,25,4257.69594650433,70,57.6959465043274,6v5,1,10,4,No,N/A,N/A,Fake & Shot,Skip,GLR,Dropped Back,16,Goal,NA,1,Near-side,Near-side Skip,13,14,L,-1,16,11-25
+GM1,UC San Diego,26,4485.1055758926605,74,45.1055758926605,even,0,10,3,N/A,No,N/A,Pick-Up & Shot,Skip,GLL,Dropped Back,8,Miss,NA,0,Near-side,Near-side Skip,13,14,L,-1,16,11-25
+GM1,UC San Diego,27,4570.30023079066,76,10.3002307906627,7v6,0,2,2,No,No,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,13,14,L,-1,16,11-25
+GM10,San Jose State,1,64.324040095,1,4.324040095,even,0,2,7,N/A,No,N/A,Drive,Direct,GHR,Open,15,Miss,NA,0,Near-side,Near-side Direct,9,13,L,-4,18,11-25
+GM10,San Jose State,2,256.364040095,4,16.364040095,6v5,0,2,2,No,N/A,N/A,Catch & Shot,Direct,GLC,Dropped Back,14,Goalie Save,NA,0,Center,NA,9,13,L,-4,18,11-25
+GM10,San Jose State,3,342.894040095,5,42.894040095,penalty,0,12,N/A,N/A,N/A,N/A,Pick-Up & Shot,Direct,GHR,N/A,NA,Miss,NA,0,N/A,NA,9,13,L,-4,18,11-25
+GM10,San Jose State,4,434.164040095,7,14.164040095,even,0,5,8,N/A,Yes,Step-Out,N/A,Direct,GHL,Pressured,12,Goalie Save,NA,0,Near-side,Near-side Direct,9,13,L,-4,18,11-25
+GM10,San Jose State,5,510.324040095,8,30.324040095,even,1,6,1,N/A,No,N/A,Pick-Up & Shot,Direct,GHL,Dropped Back,5,Goal,NA,1,Near-side,Near-side Direct,9,13,L,-4,18,11-25
+GM10,San Jose State,6,574.314040095,9,34.314040095,even,1,9,3,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,14,Goal,NA,1,Cross-cage,Cross-cage Direct,9,13,L,-4,18,11-25
+GM10,San Jose State,7,961.534040095,16,1.53404009500002,6v5,0,12,4,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,9,Miss,NA,0,Near-side,Near-side Direct,9,13,L,-4,18,11-25
+GM10,San Jose State,8,1050.104040095,17,30.1040400950001,even,1,11,7,N/A,Yes,Backhand,N/A,Direct,GHR,Pressured,13,Goal,NA,1,Near-side,Near-side Direct,9,13,L,-4,18,11-25
+GM10,San Jose State,9,1380.294040095,23,0.2940400949999,even,0,5,7,N/A,Yes,Step-Out,N/A,Direct,GHL,Pressured,7,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,9,13,L,-4,18,11-25
+GM10,San Jose State,10,1464.164040095,24,24.164040095,even,1,5,7,N/A,Yes,Step-Out,N/A,Direct,GHL,Pressured,7,Goal,NA,1,Cross-cage,Cross-cage Direct,9,13,L,-4,18,11-25
+GM10,San Jose State,11,1591.484040095,26,31.484040095,even,0,14,2,N/A,No,N/A,Fake & Shot,Skip,GLL,Dropped Back,11,Goalie Save,NA,0,Near-side,Near-side Skip,9,13,L,-4,18,11-25
+GM10,San Jose State,12,1718.704040095,28,38.704040095,even,0,14,Half-court,N/A,N/A,N/A,Pick-Up & Shot,Direct,GHC,Dropped Back,1,Miss,NA,0,Center,NA,9,13,L,-4,18,11-25
+GM10,San Jose State,13,2152.094040095,35,52.0940400949999,even,0,7,4,N/A,No,N/A,Fake & Shot,Lob,GHR,Dropped Back,2,Goalie Save,NA,0,Near-side,Near-side Lob,9,13,L,-4,18,11-25
+GM10,San Jose State,14,2287.884040095,38,7.88404009499982,even,1,11,7,N/A,Yes,Backhand,N/A,Skip,GLR,Pressured,9,Goal,NA,1,Near-side,Near-side Skip,9,13,L,-4,18,11-25
+GM10,San Jose State,15,2487.384040095,41,27.3840400949998,6v5,0,7,6,No,N/A,N/A,Quick,Direct,GHL,Dropped Back,27,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,9,13,L,-4,18,11-25
+GM10,San Jose State,16,2509.404040095,41,49.4040400950003,6v5,0,12,5,No,N/A,N/A,Catch & Shot,Direct,GHL,Dropped Back,12,Field Block,NA,0,Cross-cage,Cross-cage Direct,9,13,L,-4,18,11-25
+GM10,San Jose State,17,2587.404040095,43,7.40404009500025,even,1,6,4,N/A,No,N/A,Catch & Shot,Direct,GHL,Dropped Back,3,Goal,NA,1,Cross-cage,Cross-cage Direct,9,13,L,-4,18,11-25
+GM10,San Jose State,18,2789.734040095,46,29.7340400950002,6v5,0,14,2,No,N/A,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Miss,NA,0,Near-side,Near-side Direct,9,13,L,-4,18,11-25
+GM10,San Jose State,19,2859.304040095,47,39.3040400949999,even,0,6,5,N/A,No,N/A,Pick-Up & Shot,Direct,GHR,Dropped Back,9,Miss,NA,0,Near-side,Near-side Direct,9,13,L,-4,18,11-25
+GM10,San Jose State,20,3245.344040095,54,5.34404009499985,even,0,7,1,N/A,No,N/A,Fake & Shot,Skip,GLR,Dropped Back,3,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,9,13,L,-4,18,11-25
+GM10,San Jose State,21,3357.554040095,55,57.5540400949999,even,0,3,1,N/A,No,N/A,Catch & Shot,Skip,GLL,Open,7,Goalie Save,NA,0,Near-side,Near-side Skip,9,13,L,-4,18,11-25
+GM10,San Jose State,22,3445.524040095,57,25.5240400950001,penalty,1,11,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLL,N/A,NA,Goal,NA,1,N/A,NA,9,13,L,-4,18,11-25
+GM10,San Jose State,23,3590.884040095,59,50.8840400949998,even,0,4,1,N/A,No,N/A,Pick-Up & Shot,Lob,GHR,Pressured,2,Miss,NA,0,Cross-cage,Cross-cage Lob,9,13,L,-4,18,11-25
+GM10,San Jose State,24,3845.844040095,64,5.84404009499985,even,0,16,1,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,4,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,9,13,L,-4,18,11-25
+GM10,San Jose State,25,3929.844040095,65,29.8440400949999,penalty,1,4,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLL,N/A,NA,Goal,NA,1,N/A,NA,9,13,L,-4,18,11-25
+GM10,San Jose State,26,4041.234040095,67,21.2340400950002,even,1,4,6,N/A,No,N/A,Catch & Shot,Skip,GLR,Open,17,Goal,NA,1,Near-side,Near-side Skip,9,13,L,-4,18,11-25
+GM11,University of Pacific,1,347.920060472,5,47.9200604719999,even,0,22,6,N/A,No,N/A,Catch & Shot,Direct,GHL,Open,18,Miss,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,2,538.010060472,8,58.010060472,6v5,0,11,8,Yes,N/A,N/A,Quick,Direct,GHC,Dropped Back,19,Miss,NA,0,Center,NA,10,14,L,-4,21,11-25
+GM11,University of Pacific,3,616.600060472,10,16.600060472,even,0,5,7,N/A,Yes,Backhand,N/A,Lob,GHC,Pressured,12,Miss,NA,0,Center,NA,10,14,L,-4,21,11-25
+GM11,University of Pacific,4,756.270060472,12,36.270060472,penalty,0,10,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLL,N/A,NA,Goalie Save,NA,0,N/A,NA,10,14,L,-4,21,11-25
+GM11,University of Pacific,5,1309.160060472,21,49.1600604720002,even,1,2,2,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,4,Goal,NA,1,Cross-cage,Cross-cage Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,6,1398.800060472,23,18.800060472,even,0,2,3,N/A,No,N/A,Catch & Shot,Direct,GLL,Dropped Back,4,Miss,NA,0,Near-side,Near-side Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,7,1522.710060472,25,22.7100604719999,6v5,0,7,1,No,N/A,N/A,Fake & Shot,Direct,GHC,Dropped Back,12,Field Block,NA,0,Center,NA,10,14,L,-4,21,11-25
+GM11,University of Pacific,8,1737.390060472,28,57.390060472,6v5,0,2,2,No,N/A,N/A,Catch & Shot,Skip,GLR,Dropped Back,15,Field Block,NA,0,Cross-cage,Cross-cage Skip,10,14,L,-4,21,11-25
+GM11,University of Pacific,9,1798.480060472,29,58.4800604720001,even,0,10,4,N/A,No,N/A,Catch & Shot,Direct,GHL,Dropped Back,9,Miss,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,10,1842.900060472,30,42.900060472,even,1,2,1,N/A,No,N/A,Pick-Up & Shot,Direct,GHC,Dropped Back,15,Goal,NA,1,Center,NA,10,14,L,-4,21,11-25
+GM11,University of Pacific,11,1939.4700604719999,32,19.4700604719999,penalty,0,12,N/A,N/A,N/A,N/A,Pick-Up & Shot,Direct,GLL,N/A,NA,Miss,NA,0,N/A,NA,10,14,L,-4,21,11-25
+GM11,University of Pacific,12,1978.450060472,32,58.4500604719999,even,1,2,8,N/A,Yes,Layout,Drive,Direct,GHC,Pressured,20,Goal,NA,1,Center,NA,10,14,L,-4,21,11-25
+GM11,University of Pacific,13,2482.000060472,41,22.000060471999898,even,0,22,6,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,1,Goalie Save,NA,0,Near-side,Near-side Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,14,2552.670060472,42,32.6700604719999,6v5,1,21,6,No,N/A,N/A,Fake & Shot,Direct,GHR,Open,12,Goal,NA,1,Near-side,Near-side Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,15,2657.840060472,44,17.840060472,even,1,2,3,N/A,No,N/A,Fake & Shot,Direct,GLR,Dropped Back,13,Goal,NA,1,Cross-cage,Cross-cage Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,16,2854.660060472,47,34.6600604720002,even,1,6,8,N/A,No,N/A,Drive,Direct,GLL,Pressured,15,Goal,NA,1,Near-side,Near-side Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,17,2946.490060472,49,6.4900604720001,even,1,2,Half-court,N/A,No,N/A,Pick-Up & Shot,Lob,GHC,Dropped Back,18,Goal,NA,1,Center,NA,10,14,L,-4,21,11-25
+GM11,University of Pacific,18,2994.920060472,49,54.9200604719999,even,1,12,7,N/A,No,N/A,Drive,Direct,GHC,Open,20,Goal,NA,1,Center,NA,10,14,L,-4,21,11-25
+GM11,University of Pacific,19,3093.640060472,51,33.6400604720002,even,0,2,3,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,16,Field Block,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,20,3283.980060472,54,43.9800604719999,6v5,0,12,6,No,N/A,N/A,Fake & Shot,Direct,GHL,Dropped Back,14,Miss,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,21,3452.590060472,57,32.590060472,7v6,0,5,6,No,No,N/A,Drive,Direct,GHR,Pressured,3,Miss,NA,0,Near-side,Near-side Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,22,3753.930060472,62,33.9300604720002,even,0,6,7,N/A,Yes,Backhand,N/A,Direct,GHR,Pressured,6,Miss,NA,0,Near-side,Near-side Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,23,4002.590060472,66,42.590060472,penalty,1,6,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLR,N/A,NA,Goal,NA,1,N/A,NA,10,14,L,-4,21,11-25
+GM11,University of Pacific,24,4071.430060472,67,51.4300604720006,even,0,2,8,N/A,No,N/A,Drive,Direct,GHR,Open,18,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,25,4126.700060472,68,46.7000604719997,even,0,6,8,N/A,No,N/A,Drive,Direct,GHL,Open,21,Goalie Save,NA,0,Near-side,Near-side Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,26,4169.890060472,69,29.8900604720002,even,0,10,7,N/A,Yes,Step-Out,N/A,Lob,GHC,Pressured,9,Miss,NA,0,Center,NA,10,14,L,-4,21,11-25
+GM11,University of Pacific,27,4215.510060472,70,15.510060472001,6v5,0,6,2,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,28,4246.740060472,70,46.7400604720006,even,1,10,6,N/A,No,N/A,Pick-Up & Shot,Direct,GHL,Open,14,Goal,Shot entered goal but was not counted in official score,0,Cross-cage,Cross-cage Direct,10,14,L,-4,21,11-25
+GM11,University of Pacific,29,4518.690060472,75,18.6900604719995,6v5,0,7,1,No,N/A,N/A,Fake & Shot,Skip,GLL,Dropped Back,14,Miss,NA,0,Near-side,Near-side Skip,10,14,L,-4,21,11-25
+GM11,University of Pacific,30,4575.520060472,76,15.5200604719994,even,1,10,Half-court,N/A,No,N/A,Pick-Up & Shot,Skip,GLL,Dropped Back,2,Goal,NA,1,N/A,NA,10,14,L,-4,21,11-25
+GM12,CMS,1,114.75140679,1,54.75140679,even,0,6,4,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,3,Miss,NA,0,Near-side,Near-side Direct,12,11,W,1,NA,Unranked
+GM12,CMS,2,226.12140679,3,46.12140679,even,1,11,7,N/A,Yes,Other,N/A,Direct,GHR,Pressured,20,Goal,NA,1,Near-side,Near-side Direct,12,11,W,1,NA,Unranked
+GM12,CMS,3,534.66140679,8,54.66140679,6v5,1,2,3,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,29,Goal,NA,1,Cross-cage,Cross-cage Direct,12,11,W,1,NA,Unranked
+GM12,CMS,4,612.38140679,10,12.38140679,even,0,11,8,N/A,Yes,Other,Quick,Direct,GHC,Open,15,Goalie Save,NA,0,Center,NA,12,11,W,1,NA,Unranked
+GM12,CMS,5,720.40140679,12,0.40140679000001,6v5,0,2,1,No,N/A,N/A,Pick-Up & Shot,Direct,GHL,Dropped Back,4,Goalie Save,NA,0,Near-side,Near-side Direct,12,11,W,1,NA,Unranked
+GM12,CMS,6,793.11140679,13,13.11140679,penalty,1,2,N/A,N/A,N/A,N/A,Pick-Up & Shot,Direct,GHC,N/A,NA,Goal,NA,1,Center,NA,12,11,W,1,NA,Unranked
+GM12,CMS,7,869.14140679,14,29.14140679,even,0,12,6,N/A,No,N/A,Drive,Direct,GLL,Open,16,Miss,NA,0,Cross-cage,Cross-cage Direct,12,11,W,1,NA,Unranked
+GM12,CMS,8,893.08140679,14,53.0814067900001,even,0,9,Half-court,N/A,No,N/A,Pick-Up & Shot,Direct,Unsure,Open,3,Miss,NA,0,Unsure,NA,12,11,W,1,NA,Unranked
+GM12,CMS,9,1220.20140679,20,20.20140679,penalty,1,11,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLL,N/A,NA,Goal,NA,1,N/A,NA,12,11,W,1,NA,Unranked
+GM12,CMS,10,1292.94140679,21,32.94140679,even,0,11,6,N/A,No,N/A,Drive,Lob,GHL,Open,18,Goalie Save,NA,0,Cross-cage,Cross-cage Lob,12,11,W,1,NA,Unranked
+GM12,CMS,11,1371.20140679,22,51.20140679,penalty,1,10,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLR,N/A,NA,Goal,NA,1,N/A,NA,12,11,W,1,NA,Unranked
+GM12,CMS,12,1451.41140679,24,11.41140679,even,1,12,3,N/A,No,N/A,Fake & Shot,Direct,GLR,Open,16,Goal,NA,1,Cross-cage,Cross-cage Direct,12,11,W,1,NA,Unranked
+GM12,CMS,13,1648.80140679,27,28.8014067900001,even,0,7,1,N/A,No,N/A,Pick-Up & Shot,Lob,GHR,Pressured,1,Miss,NA,0,Cross-cage,Cross-cage Lob,12,11,W,1,NA,Unranked
+GM12,CMS,14,1698.24140679,28,18.2414067899999,even,0,9,1,N/A,No,N/A,Fake & Shot,Direct,GHR,Open,14,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,12,11,W,1,NA,Unranked
+GM12,CMS,15,2100.90140679,35,0.901406789999783,even,1,12,4,N/A,No,N/A,Fake & Shot,Direct,GLR,Dropped Back,8,Goal,NA,1,Near-side,Near-side Direct,12,11,W,1,NA,Unranked
+GM12,CMS,16,2613.72140679,43,33.7214067899999,6v5,0,10,5,No,N/A,N/A,Catch & Shot,Skip,GLR,Dropped Back,NA,Goalie Save,NA,0,Near-side,Near-side Skip,12,11,W,1,NA,Unranked
+GM12,CMS,17,2645.43140679,44,5.43140678999998,even,0,12,1,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,12,11,W,1,NA,Unranked
+GM12,CMS,18,2944.51140679,49,4.51140678999991,even,1,6,6,N/A,No,N/A,Catch & Shot,Direct,GHL,Open,NA,Goal,NA,1,Cross-cage,Cross-cage Direct,12,11,W,1,NA,Unranked
+GM12,CMS,19,3014.43140679,50,14.43140679,even,0,6,6,N/A,No,N/A,Pick-Up & Shot,Direct,GHR,Dropped Back,NA,Goalie Save,NA,0,Near-side,Near-side Direct,12,11,W,1,NA,Unranked
+GM12,CMS,20,3118.23140679,51,58.2314067899997,penalty,1,12,N/A,N/A,N/A,N/A,Pick-Up & Shot,Direct,GHL,N/A,NA,Goal,NA,1,N/A,NA,12,11,W,1,NA,Unranked
+GM12,CMS,21,3205.06140679,53,25.0614067900001,even,0,6,4,N/A,No,N/A,Pick-Up & Shot,Direct,GHL,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,12,11,W,1,NA,Unranked
+GM12,CMS,22,3315.09140679,55,15.0914067899998,even,0,11,8,N/A,Yes,Backhand,N/A,Direct,GHR,Pressured,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,12,11,W,1,NA,Unranked
+GM12,CMS,23,3705.47140679,61,45.4714067899999,6v5,1,2,4,No,N/A,N/A,Fake & Shot,Direct,GLR,Dropped Back,NA,Goal,NA,1,Near-side,Near-side Direct,12,11,W,1,NA,Unranked
+GM12,CMS,24,3998.94140679,66,38.9414067900002,even,1,6,7,N/A,Yes,Step-Out,N/A,Direct,GHL,Pressured,NA,Goal,NA,1,Cross-cage,Cross-cage Direct,12,11,W,1,NA,Unranked
+GM12,CMS,25,4216.70140679,70,16.70140679,6v5,1,10,4,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Goal,NA,1,Near-side,Near-side Direct,12,11,W,1,NA,Unranked
+GM12,CMS,26,4455.90140679,74,15.9014067900007,even,0,6,6,N/A,No,N/A,Catch & Shot,Direct,GHL,Pressured,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,12,11,W,1,NA,Unranked
+GM12,CMS,27,4490.49140679,74,50.4914067899999,even,0,6,7,N/A,Yes,Step-Out,N/A,Direct,Unsure,Pressured,NA,Field Block,NA,0,Unsure,NA,12,11,W,1,NA,Unranked
+GM16,Arizona State,1,133.96,2,13.96,even,0,12,7,N/A,No,N/A,Drive,Direct,GHL,Dropped Back,10,Miss,NA,0,Cross-cage,Cross-cage Direct,5,19,L,-14,5,Top 10
+GM16,Arizona State,2,205.87,3,25.87,even,0,5,8,N/A,Yes,Step-Out,N/A,Direct,GHC,Pressured,14,Goalie Save,NA,0,Center,NA,5,19,L,-14,5,Top 10
+GM16,Arizona State,3,275.77,4,35.77,6v5,0,6,2,No,N/A,N/A,Pick-Up & Shot,Direct,Unsure,Dropped Back,15,Field Block,NA,0,Unsure,NA,5,19,L,-14,5,Top 10
+GM16,Arizona State,4,290.87,4,50.87,6v5,0,22,8,No,N/A,N/A,Drive,Direct,GHR,Open,19,Miss,NA,0,Cross-cage,Cross-cage Direct,5,19,L,-14,5,Top 10
+GM16,Arizona State,5,425.9,7,5.89999999999998,even,0,7,5,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,13,Miss,NA,0,Cross-cage,Cross-cage Direct,5,19,L,-14,5,Top 10
+GM16,Arizona State,6,648.87,10,48.87,even,0,22,4,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,4,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,5,19,L,-14,5,Top 10
+GM16,Arizona State,7,848.02,14,8.01999999999998,7v6,0,Unknown,2,No,No,N/A,Pick-Up & Shot,Lob,GHR,Open,1,Miss,Goalie,0,Cross-cage,Cross-cage Lob,5,19,L,-14,5,Top 10
+GM16,Arizona State,8,1209.58,20,9.57999999999993,6v5,0,12,6,No,N/A,N/A,Fake & Shot,Skip,GLL,Open,26,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,5,19,L,-14,5,Top 10
+GM16,Arizona State,9,1326.66,22,6.66000000000008,even,0,14,5,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,7,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,5,19,L,-14,5,Top 10
+GM16,Arizona State,10,1422.35,23,42.3499999999999,penalty,0,12,N/A,N/A,N/A,N/A,Pick-Up & Shot,Direct,GHL,N/A,NA,Goalie Save,NA,0,N/A,NA,5,19,L,-14,5,Top 10
+GM16,Arizona State,11,1458.52,24,18.52,even,0,12,7,N/A,Yes,Step-Out,N/A,Skip,GLC,Pressured,18,Goalie Save,NA,0,Center,NA,5,19,L,-14,5,Top 10
+GM16,Arizona State,12,1750.2,29,10.2,6v5,0,16,2,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,23,Miss,NA,0,Cross-cage,Cross-cage Direct,5,19,L,-14,5,Top 10
+GM16,Arizona State,13,1838.15,30,38.1500000000001,6v5,0,18,6,No,N/A,N/A,Catch & Shot,Direct,GHR,Open,15,Goalie Save,NA,0,Near-side,Near-side Direct,5,19,L,-14,5,Top 10
+GM16,Arizona State,14,1877.5,31,17.5,7v6,0,7,6,No,No,N/A,Drive,Lob,GHL,Open,15,Miss,NA,0,Cross-cage,Cross-cage Lob,5,19,L,-14,5,Top 10
+GM16,Arizona State,15,2286.96,38,6.96000000000004,6v5,0,10,3,No,N/A,N/A,Catch & Shot,Direct,GHL,Dropped Back,NA,Goalie Save,NA,0,Near-side,Near-side Direct,5,19,L,-14,5,Top 10
+GM16,Arizona State,16,2743.54,45,43.54,6v5,0,22,6,No,N/A,N/A,Catch & Shot,Direct,GHR,Open,NA,Goalie Save,NA,0,Near-side,Near-side Direct,5,19,L,-14,5,Top 10
+GM16,Arizona State,17,2780.5,46,20.5,6v5,0,22,6,No,N/A,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,5,19,L,-14,5,Top 10
+GM16,Arizona State,18,2810.78,46,50.7800000000002,penalty,1,6,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLR,N/A,NA,Goal,NA,1,N/A,NA,5,19,L,-14,5,Top 10
+GM16,Arizona State,19,2911.11,48,31.1100000000001,even,0,6,6,N/A,No,N/A,Catch & Shot,Direct,GHR,Open,NA,Goalie Save,NA,0,Near-side,Near-side Direct,5,19,L,-14,5,Top 10
+GM16,Arizona State,20,2984.24,49,44.2399999999998,even,0,6,7,N/A,Yes,Backhand,N/A,Direct,GHC,Pressured,NA,Goalie Save,NA,0,Center,NA,5,19,L,-14,5,Top 10
+GM16,Arizona State,21,3061.99,51,1.98999999999978,6v5,0,16,2,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Field Block,NA,0,Cross-cage,Cross-cage Direct,5,19,L,-14,5,Top 10
+GM16,Arizona State,22,3505.38,58,25.3800000000001,even,0,24,6,N/A,No,N/A,Fake & Shot,Skip,GLL,Open,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,5,19,L,-14,5,Top 10
+GM16,Arizona State,23,3734.01,62,14.0100000000002,6v5,1,14,3,No,N/A,N/A,Catch & Shot,Skip,GLL,Dropped Back,NA,Goal,NA,1,Near-side,Near-side Skip,5,19,L,-14,5,Top 10
+GM16,Arizona State,24,3876.07,64,36.0700000000002,6v5,0,14,2,No,N/A,N/A,Pick-Up & Shot,Skip,GLR,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,5,19,L,-14,5,Top 10
+GM16,Arizona State,25,3884.63,64,44.6300000000001,6v5,1,12,6,No,N/A,N/A,Catch & Shot,Direct,GLL,Open,NA,Goal,NA,1,Cross-cage,Cross-cage Direct,5,19,L,-14,5,Top 10
+GM16,Arizona State,26,4112.91,68,32.9099999999999,even,1,14,7,N/A,No,N/A,Catch & Shot,Skip,GLL,Open,NA,Goal,NA,1,Cross-cage,Cross-cage Skip,5,19,L,-14,5,Top 10
+GM16,Arizona State,27,4180.87,69,40.8699999999999,6v5,1,14,7,Yes,N/A,N/A,Quick,Direct,GHR,Pressured,NA,Goal,NA,1,Near-side,Near-side Direct,5,19,L,-14,5,Top 10
+GM17,California Baptist University,1,74.00202717,1,14.00202717,even,0,5,7,N/A,Yes,Step-Out,N/A,Skip,GLL,Pressured,15,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,10,9,W,1,22,11-25
+GM17,California Baptist University,2,160.73202717,2,40.73202717,even,1,21,4,N/A,No,N/A,Fake & Shot,Direct,GLR,Dropped Back,8,Goal,NA,1,Near-side,Near-side Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,3,338.85202717,5,38.85202717,6v5,0,5,5,Yes,N/A,N/A,Catch & Shot,Skip,GLR,Dropped Back,11,Goalie Save,NA,0,Near-side,Near-side Skip,10,9,W,1,22,11-25
+GM17,California Baptist University,4,476.85202717,7,56.85202717,even,1,7,7,N/A,No,N/A,Drive,Skip,GLL,Open,15,Goal,NA,1,Cross-cage,Cross-cage Skip,10,9,W,1,22,11-25
+GM17,California Baptist University,5,701.12202717,11,41.12202717,6v5,0,10,8,Yes,N/A,N/A,Quick,Skip,GLR,Open,17,Miss,NA,0,Cross-cage,Cross-cage Skip,10,9,W,1,22,11-25
+GM17,California Baptist University,6,979.11202717,16,19.11202717,6v5,0,21,4,No,N/A,N/A,Pick-Up & Shot,Skip,GLR,Dropped Back,18,Goalie Save,NA,0,Near-side,Near-side Skip,10,9,W,1,22,11-25
+GM17,California Baptist University,7,1053.88202717,17,33.8820271699999,even,0,22,3,N/A,No,N/A,Pick-Up & Shot,Lob,GHR,Dropped Back,15,Goalie Save,NA,0,Cross-cage,Cross-cage Lob,10,9,W,1,22,11-25
+GM17,California Baptist University,8,1106.51202717,18,26.51202717,even,1,5,7,N/A,Yes,Step-Out,N/A,Direct,GLL,Pressured,11,Goal,NA,1,Cross-cage,Cross-cage Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,9,1202.28202717,20,2.28202716999999,6v5,0,7,2,No,N/A,N/A,Fake & Shot,Skip,GLL,Dropped Back,27,Field Block,NA,0,Near-side,Near-side Skip,10,9,W,1,22,11-25
+GM17,California Baptist University,10,1254.11202717,20,54.1120271699999,even,1,5,7,N/A,Yes,Layout,N/A,Direct,GHL,Pressured,15,Goal,NA,1,Cross-cage,Cross-cage Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,11,1437.64202717,23,57.6420271699999,even,1,3,3,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,10,Goal,NA,1,Near-side,Near-side Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,12,1806.98202717,30,6.98202717000004,even,0,10,3,N/A,No,N/A,Fake & Shot,Skip,GLC,Dropped Back,1,Goalie Save,NA,0,Center,NA,10,9,W,1,22,11-25
+GM17,California Baptist University,13,2180.78202717,36,20.7820271700002,even,0,6,4,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,14,2212.08202717,36,52.0820271699999,even,0,5,7,N/A,Yes,Layout,N/A,Direct,GLC,Pressured,NA,Goalie Save,NA,0,Center,NA,10,9,W,1,22,11-25
+GM17,California Baptist University,15,2324.85202717,38,44.8520271699999,6v5,0,16,1,No,N/A,N/A,Fake & Shot,Direct,GLR,Dropped Back,NA,Field Block,NA,0,Cross-cage,Cross-cage Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,16,2330.89202717,38,50.8920271700003,6v5,1,7,8,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,25,Goal,NA,1,Cross-cage,Cross-cage Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,17,2448.31202717,40,48.31202717,even,0,5,7,N/A,Yes,Layout,N/A,Direct,GLL,Pressured,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,18,2487.95202717,41,27.9520271700003,even,1,6,6,N/A,No,N/A,Drive,Direct,GHL,Open,18,Goal,NA,1,Cross-cage,Cross-cage Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,19,2591.93202717,43,11.9320271700003,even,0,8,8,N/A,No,N/A,Drive,Direct,GLR,Pressured,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,20,2800.65202717,46,40.6520271700001,even,1,5,8,N/A,Yes,Backhand,N/A,Direct,GHC,Pressured,19,Goal,NA,1,Center,NA,10,9,W,1,22,11-25
+GM17,California Baptist University,21,2914.95202717,48,34.9520271700003,6v5,0,12,4,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Field Block,NA,0,Near-side,Near-side Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,22,2924.61202717,48,44.6120271700001,6v5,0,12,3,No,N/A,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Field Block,NA,0,Near-side,Near-side Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,23,2974.91202717,49,34.9120271700003,even,0,6,4,N/A,No,N/A,Catch & Shot,Skip,GLL,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,10,9,W,1,22,11-25
+GM17,California Baptist University,24,3234.50202717,53,54.50202717,even,0,12,3,N/A,No,N/A,Fake & Shot,Direct,GLR,Dropped Back,NA,Field Block,NA,0,Cross-cage,Cross-cage Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,25,3297.58202717,54,57.58202717,6v5,1,7,8,No,N/A,N/A,Fake & Shot,Direct,GHL,Dropped Back,23,Goal,NA,1,Near-side,Near-side Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,26,3582.86202717,59,42.8620271700001,even,0,6,8,N/A,Yes,Layout,Drive,Direct,GHC,Pressured,NA,Miss,NA,0,Center,NA,10,9,W,1,22,11-25
+GM17,California Baptist University,27,3715.85202717,61,55.8520271699999,6v5,0,10,2,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,28,3728.06202717,62,8.06202716999996,6v5,0,21,7,Yes,N/A,N/A,Catch & Shot,Direct,GHR,Open,NA,Goalie Save,NA,0,Near-side,Near-side Direct,10,9,W,1,22,11-25
+GM17,California Baptist University,29,3909.03202717,65,9.03202717000022,6v5,1,12,1,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,6,Goal,NA,1,Cross-cage,Cross-cage Direct,10,9,W,1,22,11-25
+GM18,Wagner,1,82.991698648,1,22.991698648,even,0,5,7,N/A,Yes,Step-Out,N/A,Lob,GLR,Pressured,3,Goalie Save,NA,0,Near-side,Near-side Lob,9,14,L,-5,18,11-25
+GM18,Wagner,2,137.291698648,2,17.291698648,even,0,7,2,N/A,No,N/A,Fake & Shot,Skip,GLR,Dropped Back,5,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,9,14,L,-5,18,11-25
+GM18,Wagner,3,289.021698648,4,49.021698648,6v5,1,7,6,No,N/A,N/A,Catch & Shot,Skip,GLL,Dropped Back,21,Goal,NA,1,Cross-cage,Cross-cage Skip,9,14,L,-5,18,11-25
+GM18,Wagner,4,407.161698648,6,47.161698648,penalty,1,6,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLR,N/A,NA,Goal,NA,1,N/A,NA,9,14,L,-5,18,11-25
+GM18,Wagner,5,606.751698648,10,6.751698648,6v5,0,10,2,No,N/A,N/A,Catch & Shot,Skip,GLC,Dropped Back,3,Goalie Save,NA,0,Center,NA,9,14,L,-5,18,11-25
+GM18,Wagner,6,656.561698648,10,56.5616986480001,even,0,10,4,N/A,No,N/A,Fake & Shot,Skip,GLR,Dropped Back,NA,Miss,NA,0,Near-side,Near-side Skip,9,14,L,-5,18,11-25
+GM18,Wagner,7,698.201698648,11,38.201698648,6v5,1,2,2,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,15,Goal,NA,1,Cross-cage,Cross-cage Direct,9,14,L,-5,18,11-25
+GM18,Wagner,8,794.371698648,13,14.371698648,even,0,22,4,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,1,Miss,NA,0,Cross-cage,Cross-cage Direct,9,14,L,-5,18,11-25
+GM18,Wagner,9,1117.751698648,18,37.751698648,even,0,6,4,N/A,No,N/A,Catch & Shot,Direct,GHL,Dropped Back,15,Miss,NA,0,Cross-cage,Cross-cage Direct,9,14,L,-5,18,11-25
+GM18,Wagner,10,1130.141698648,18,50.1416986480001,even,0,16,1,N/A,No,N/A,Fake & Shot,Direct,GHL,Open,20,Miss,NA,0,Near-side,Near-side Direct,9,14,L,-5,18,11-25
+GM18,Wagner,11,1186.741698648,19,46.741698648,6v5,1,5,7,Yes,N/A,N/A,Quick,Skip,GLR,Open,NA,Goal,NA,1,Near-side,Near-side Skip,9,14,L,-5,18,11-25
+GM18,Wagner,12,1341.611698648,22,21.6116986479999,even,1,5,7,N/A,Yes,Backhand,N/A,Direct,GLL,Pressured,NA,Goal,NA,1,Cross-cage,Cross-cage Direct,9,14,L,-5,18,11-25
+GM18,Wagner,13,1422.561698648,23,42.5616986479999,even,1,6,7,N/A,Yes,Backhand,N/A,Direct,GLL,Pressured,6,Goal,NA,1,Cross-cage,Cross-cage Direct,9,14,L,-5,18,11-25
+GM18,Wagner,14,1728.201698648,28,48.201698648,even,0,10,4,N/A,No,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Field Block,NA,0,Near-side,Near-side Direct,9,14,L,-5,18,11-25
+GM18,Wagner,15,1732.741698648,28,52.741698648,even,0,2,2,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Field Block,NA,0,Cross-cage,Cross-cage Direct,9,14,L,-5,18,11-25
+GM18,Wagner,16,1942.511698648,32,22.511698648,6v5,0,10,6,No,N/A,N/A,Catch & Shot,Skip,GLL,Dropped Back,1,Miss,NA,0,Cross-cage,Cross-cage Skip,9,14,L,-5,18,11-25
+GM18,Wagner,17,2379.861698648,39,39.8616986479997,even,0,5,7,N/A,Yes,Layout,N/A,Direct,GLL,Pressured,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,9,14,L,-5,18,11-25
+GM18,Wagner,18,2481.061698648,41,21.0616986479999,even,0,6,8,N/A,Yes,Backhand,N/A,Direct,GHC,Pressured,NA,Goalie Save,NA,0,Center,NA,9,14,L,-5,18,11-25
+GM18,Wagner,19,2617.291698648,43,37.291698648,6v5,0,10,2,No,N/A,N/A,Catch & Shot,Direct,GHL,Dropped Back,NA,Goalie Save,NA,0,Near-side,Near-side Direct,9,14,L,-5,18,11-25
+GM18,Wagner,20,2697.181698648,44,57.1816986479998,penalty,1,10,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLL,N/A,NA,Goal,NA,1,N/A,NA,9,14,L,-5,18,11-25
+GM18,Wagner,21,2905.961698648,48,25.9616986479996,6v5,0,2,2,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,9,14,L,-5,18,11-25
+GM18,Wagner,22,3088.891698648,51,28.8916986479999,6v5,0,5,7,No,N/A,N/A,Catch & Shot,Direct,GHL,Open,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,9,14,L,-5,18,11-25
+GM18,Wagner,23,3150.501698648,52,30.501698648,7v6,0,12,5,No,No,N/A,Catch & Shot,Direct,GHL,Dropped Back,NA,Field Block,NA,0,Cross-cage,Cross-cage Direct,9,14,L,-5,18,11-25
+GM18,Wagner,25,3414.771698648,56,54.771698648,even,0,6,8,N/A,Yes,Backhand,N/A,Direct,GLC,Pressured,NA,Goalie Save,NA,0,Center,NA,9,14,L,-5,18,11-25
+GM18,Wagner,26,3515.821698648,58,35.8216986479997,even,0,7,4,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,9,14,L,-5,18,11-25
+GM18,Wagner,27,3694.411698648,61,34.4116986479999,6v5,1,10,2,No,N/A,N/A,Catch & Shot,Direct,GHL,Dropped Back,NA,Goal,NA,1,Near-side,Near-side Direct,9,14,L,-5,18,11-25
+GM18,Wagner,28,4002.371698648,66,42.3716986479999,even,0,3,4,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,9,14,L,-5,18,11-25
+GM18,Wagner,29,4042.231698648,67,22.231698648,even,0,9,8,N/A,Yes,Layout,Drive,Direct,GLC,Pressured,NA,Goalie Save,NA,0,Center,NA,9,14,L,-5,18,11-25
+GM18,Wagner,30,4121.801698648,68,41.8016986480006,even,1,18,8,N/A,No,N/A,Catch & Shot,Direct,GLR,Open,NA,Goal,NA,1,Cross-cage,Cross-cage Direct,9,14,L,-5,18,11-25
+GM20,Princeton,1,167.554920562,2,47.554920562,6v5,0,5,7,Yes,N/A,N/A,Catch & Shot,Skip,GLR,Open,NA,Goalie Save,NA,0,Near-side,Near-side Skip,1,12,L,-11,10,Top 10
+GM20,Princeton,2,488.334920562,8,8.33492056199998,even,0,22,3,N/A,No,N/A,Catch & Shot,Direct,GHR,Dropped Back,2,Miss,NA,0,Cross-cage,Cross-cage Direct,1,12,L,-11,10,Top 10
+GM20,Princeton,3,576.524920562,9,36.524920562,6v5,0,12,2,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,1,12,L,-11,10,Top 10
+GM20,Princeton,4,643.604920562,10,43.6049205620001,even,0,12,3,N/A,No,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,1,12,L,-11,10,Top 10
+GM20,Princeton,5,719.784920562,11,59.784920562,penalty,0,6,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLR,N/A,NA,Goalie Save,NA,0,N/A,NA,1,12,L,-11,10,Top 10
+GM20,Princeton,6,769.494920562,12,49.4949205620001,penalty,0,2,N/A,N/A,N/A,N/A,Pick-Up & Shot,Direct,GHC,N/A,NA,Goalie Save,NA,0,Center,NA,1,12,L,-11,10,Top 10
+GM20,Princeton,7,865.454920562,14,25.454920562,even,0,7,5,N/A,No,N/A,Fake & Shot,Direct,GLL,Dropped Back,13,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,1,12,L,-11,10,Top 10
+GM20,Princeton,8,1184.204920562,19,44.2049205620001,even,0,21,4,N/A,No,N/A,Fake & Shot,Lob,GHC,Dropped Back,2,Miss,NA,0,Center,NA,1,12,L,-11,10,Top 10
+GM20,Princeton,9,1269.784920562,21,9.78492056200002,6v5,0,12,6,No,N/A,N/A,Catch & Shot,Direct,Unsure,Dropped Back,NA,Field Block,NA,0,Unsure,NA,1,12,L,-11,10,Top 10
+GM20,Princeton,10,1370.954920562,22,50.9549205620001,6v5,0,7,2,No,N/A,N/A,Catch & Shot,Direct,GLR,Dropped Back,9,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,1,12,L,-11,10,Top 10
+GM20,Princeton,11,1548.694920562,25,48.6949205620001,6v5,0,2,2,No,N/A,N/A,Catch & Shot,Skip,GLR,Dropped Back,12,Field Block,NA,0,Cross-cage,Cross-cage Skip,1,12,L,-11,10,Top 10
+GM20,Princeton,12,1658.134920562,27,38.1349205619999,6v5,0,7,5,Yes,N/A,N/A,Catch & Shot,Direct,GHC,Dropped Back,18,Goalie Save,NA,0,Center,NA,1,12,L,-11,10,Top 10
+GM20,Princeton,13,1715.104920562,28,35.104920562,even,0,12,3,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,9,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,1,12,L,-11,10,Top 10
+GM20,Princeton,14,1743.564920562,29,3.564920562,even,0,2,2,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,14,Field Block,NA,0,Cross-cage,Cross-cage Direct,1,12,L,-11,10,Top 10
+GM20,Princeton,15,1810.334920562,30,10.334920562,even,0,10,3,N/A,No,N/A,Catch & Shot,Skip,GLL,Dropped Back,5,Goalie Save,NA,0,Near-side,Near-side Skip,1,12,L,-11,10,Top 10
+GM20,Princeton,16,1843.954920562,30,43.9549205620001,7v6,0,6,5,No,No,N/A,Catch & Shot,Direct,Unsure,Dropped Back,NA,Field Block,NA,0,Unsure,NA,1,12,L,-11,10,Top 10
+GM20,Princeton,17,2251.404920562,37,31.4049205619999,6v5,0,22,2,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,1,12,L,-11,10,Top 10
+GM20,Princeton,18,2533.204920562,42,13.2049205620001,even,0,2,2,N/A,No,N/A,Pick-Up & Shot,Lob,GHR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Lob,1,12,L,-11,10,Top 10
+GM20,Princeton,19,2640.734920562,44,0.734920561999843,even,0,10,2,N/A,No,N/A,Pick-Up & Shot,Direct,GHC,Dropped Back,NA,Goalie Save,NA,0,Center,NA,1,12,L,-11,10,Top 10
+GM20,Princeton,20,2782.774920562,46,22.7749205619998,6v5,1,14,7,Yes,N/A,N/A,Catch & Shot,Direct,GHC,Open,NA,Goal,NA,1,Center,NA,1,12,L,-11,10,Top 10
+GM20,Princeton,21,2970.254920562,49,30.2549205619998,even,0,16,2,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Field Block,NA,0,Cross-cage,Cross-cage Direct,1,12,L,-11,10,Top 10
+GM20,Princeton,22,3236.674920562,53,56.6749205619999,even,0,2,8,N/A,No,N/A,Drive,Lob,GHC,Open,NA,Goalie Save,NA,0,Center,NA,1,12,L,-11,10,Top 10
+GM20,Princeton,23,3326.474920562,55,26.4749205620001,penalty,0,6,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLR,N/A,NA,Goalie Save,NA,0,N/A,NA,1,12,L,-11,10,Top 10
+GM20,Princeton,24,3491.984920562,58,11.9849205619998,6v5,0,5,7,Yes,N/A,N/A,Catch & Shot,Direct,GHR,Open,NA,Goalie Save,NA,0,Near-side,Near-side Direct,1,12,L,-11,10,Top 10
+GM20,Princeton,25,3519.514920562,58,39.514920562,even,0,12,4,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Miss,NA,0,Near-side,Near-side Direct,1,12,L,-11,10,Top 10
+GM20,Princeton,26,3567.444920562,59,27.4449205619999,even,0,2,2,N/A,No,N/A,Fake & Shot,Direct,GLR,Open,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,1,12,L,-11,10,Top 10
+GM20,Princeton,27,3705.114920562,61,45.114920562,6v5,0,10,2,No,N/A,N/A,Fake & Shot,Skip,GLR,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,1,12,L,-11,10,Top 10
+GM20,Princeton,28,3788.404920562,63,8.40492056199992,even,0,10,4,N/A,No,N/A,Fake & Shot,Skip,GLL,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,1,12,L,-11,10,Top 10
+GM20,Princeton,29,3828.764920562,63,48.764920562,6v5,0,19,7,Yes,N/A,N/A,Catch & Shot,Skip,GLC,Open,NA,Goalie Save,NA,0,Center,NA,1,12,L,-11,10,Top 10
+GM22,Princeton,1,346.537832088,5,46.537832088,6v5,0,6,5,No,N/A,N/A,Catch & Shot,Skip,GLL,Dropped Back,10,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,6,14,L,-8,10,Top 10
+GM22,Princeton,2,492.587832088,8,12.587832088,penalty,1,10,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLR,N/A,NA,Goal,NA,1,N/A,NA,6,14,L,-8,10,Top 10
+GM22,Princeton,3,669.087832088,11,9.08783208800003,even,0,10,Half-court,N/A,No,N/A,Pick-Up & Shot,Skip,GLR,Dropped Back,2,Goalie Save,NA,0,N/A,NA,6,14,L,-8,10,Top 10
+GM22,Princeton,4,746.087832088,12,26.087832088,even,0,12,8,N/A,Yes,Step-Out,N/A,Skip,GLR,Pressured,12,Miss,NA,0,Cross-cage,Cross-cage Skip,6,14,L,-8,10,Top 10
+GM22,Princeton,5,955.117832088,15,55.117832088,6v5,0,2,2,No,N/A,N/A,Fake & Shot,Direct,GLR,Dropped Back,13,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,6,1031.387832088,17,11.3878320880001,even,1,8,7,N/A,Yes,Other,Quick,Direct,GHR,Open,17,Goal,NA,1,Near-side,Near-side Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,7,1427.567832088,23,47.5678320879999,6v5,0,17,2,No,N/A,N/A,Fake & Shot,Direct,GHL,Dropped Back,17,Goalie Save,NA,0,Near-side,Near-side Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,8,1615.967832088,26,55.967832088,6v5,0,2,2,No,N/A,N/A,Catch & Shot,Skip,GLC,Dropped Back,11,Goalie Save,NA,0,Center,NA,6,14,L,-8,10,Top 10
+GM22,Princeton,9,1708.187832088,28,28.1878320879998,even,0,8,3,N/A,No,N/A,Fake & Shot,Direct,GHC,Dropped Back,6,Miss,NA,0,Center,NA,6,14,L,-8,10,Top 10
+GM22,Princeton,10,1796.277832088,29,56.277832088,even,0,22,7,N/A,No,N/A,Fake & Shot,Direct,GHR,Open,16,Goalie Save,NA,0,Near-side,Near-side Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,11,1834.767832088,30,34.767832088,6v5,0,3,2,No,N/A,N/A,Fake & Shot,Direct,GHL,Dropped Back,15,Miss,NA,0,Near-side,Near-side Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,12,1853.567832088,30,53.5678320879999,6v5,0,22,4,No,N/A,N/A,Catch & Shot,Skip,GLR,Dropped Back,20,Miss,NA,0,Near-side,Near-side Skip,6,14,L,-8,10,Top 10
+GM22,Princeton,13,2002.917832088,33,22.9178320880001,6v5,1,2,3,No,N/A,N/A,Fake & Shot,Direct,GLR,Dropped Back,15,Goal,NA,1,Cross-cage,Cross-cage Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,14,2487.437832088,41,27.4378320879996,even,0,17,2,N/A,No,N/A,Pick-Up & Shot,Lob,GHR,Dropped Back,1,Goalie Save,NA,0,Cross-cage,Cross-cage Lob,6,14,L,-8,10,Top 10
+GM22,Princeton,15,2547.717832088,42,27.7178320880003,even,0,12,3,N/A,No,N/A,Fake & Shot,Direct,GLR,Dropped Back,10,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,16,2602.557832088,43,22.5578320879995,even,0,2,2,N/A,No,N/A,Fake & Shot,Direct,GLR,Dropped Back,12,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,17,3013.247832088,50,13.247832088,even,0,14,2,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,3,Miss,NA,0,Near-side,Near-side Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,18,3290.017832088,54,50.0178320879995,7v6,0,16,2,No,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,1,Goalie Save,NA,0,Near-side,Near-side Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,19,3512.557832088,58,32.5578320879995,even,0,7,1,N/A,No,N/A,Fake & Shot,Skip,GLL,Dropped Back,6,Goalie Save,NA,0,Near-side,Near-side Skip,6,14,L,-8,10,Top 10
+GM22,Princeton,20,3573.557832088,59,33.5578320879995,6v5,1,2,8,Yes,N/A,N/A,Catch & Shot,Direct,GLR,Dropped Back,29,Goal,NA,1,Cross-cage,Cross-cage Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,21,3646.107832088,60,46.1078320880001,even,0,6,6,N/A,No,N/A,Catch & Shot,Direct,GLL,Dropped Back,17,Miss,NA,0,Cross-cage,Cross-cage Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,22,3690.627832088,61,30.6278320880001,even,0,2,8,N/A,No,N/A,Drive,Direct,GHR,Open,16,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,23,3702.437832088,61,42.437832088,even,1,12,4,N/A,No,N/A,Fake & Shot,Direct,GLR,Dropped Back,24,Goal,NA,1,Near-side,Near-side Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,24,3834.377832088,63,54.3778320880001,6v5,1,3,2,No,N/A,N/A,Catch & Shot,Skip,GLR,Dropped Back,20,Goal,NA,1,Cross-cage,Cross-cage Skip,6,14,L,-8,10,Top 10
+GM22,Princeton,25,4016.487832088,66,56.4878320879998,even,0,10,3,N/A,No,N/A,Pick-Up & Shot,Direct,GHL,Dropped Back,4,Field Block,NA,0,Near-side,Near-side Direct,6,14,L,-8,10,Top 10
+GM22,Princeton,26,4178.217832088,69,38.2178320880003,even,0,Unknown,1,N/A,No,N/A,Pick-Up & Shot,Direct,GLL,Dropped Back,12,Field Block,NA,0,Near-side,Near-side Direct,6,14,L,-8,10,Top 10
+GM24,San Diego State,1,165.607455555556,2,45.6074555555556,even,0,12,3,N/A,No,N/A,Pick-Up & Shot,Direct,GLR,Dropped Back,5,Miss,NA,0,Cross-cage,Cross-cage Direct,13,17,L,-4,16,11-25
+GM24,San Diego State,2,221.307455555556,3,41.3074555555555,even,0,12,6,N/A,No,N/A,Drive,Direct,GLR,Pressured,11,Goalie Save,NA,0,Near-side,Near-side Direct,13,17,L,-4,16,11-25
+GM24,San Diego State,3,415.987455555556,6,55.9874555555556,6v5,0,2,4,No,N/A,N/A,Catch & Shot,Direct,GLR,Dropped Back,13,Goalie Save,NA,0,Near-side,Near-side Direct,13,17,L,-4,16,11-25
+GM24,San Diego State,4,723.087455555556,12,3.08745555555561,even,0,7,1,N/A,No,N/A,Fake & Shot,Lob,GHC,Dropped Back,12,Miss,NA,0,Center,NA,13,17,L,-4,16,11-25
+GM24,San Diego State,5,795.187455555556,13,15.1874555555555,6v5,0,3,3,No,N/A,N/A,Fake & Shot,Direct,GLL,Dropped Back,27,Goalie Save,NA,0,Near-side,Near-side Direct,13,17,L,-4,16,11-25
+GM24,San Diego State,6,920.057455555556,15,20.0574555555556,7v6,0,7,2,No,No,N/A,Foul & Shot,Direct,GHR,Pressured,1,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,13,17,L,-4,16,11-25
+GM24,San Diego State,7,1225.82745555556,20,25.8274555555558,even,1,12,6,N/A,No,N/A,Drive,Direct,GHC,Pressured,12,Goal,NA,1,Center,NA,13,17,L,-4,16,11-25
+GM24,San Diego State,8,1296.10745555556,21,36.1074555555556,even,0,16,2,N/A,No,N/A,Fake & Shot,Direct,GHR,Pressured,3,Miss,NA,0,Cross-cage,Cross-cage Direct,13,17,L,-4,16,11-25
+GM24,San Diego State,9,1382.35745555556,23,2.35745555555559,even,0,3,3,N/A,No,N/A,Fake & Shot,Skip,GLC,Dropped Back,12,Miss,NA,0,Center,NA,13,17,L,-4,16,11-25
+GM24,San Diego State,10,1420.70745555556,23,40.707455555556,even,1,22,1,N/A,No,N/A,Catch & Shot,Skip,GLL,Open,16,Goal,NA,1,Near-side,Near-side Skip,13,17,L,-4,16,11-25
+GM24,San Diego State,11,1492.63745555556,24,52.6374555555558,even,0,6,8,N/A,Yes,Step-Out,Drive,Direct,GLC,Pressured,10,Miss,NA,0,Center,NA,13,17,L,-4,16,11-25
+GM24,San Diego State,12,1550.27745555556,25,50.2774555555557,6v5,0,9,4,No,N/A,N/A,Fake & Shot,Direct,GLL,Dropped Back,21,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,13,17,L,-4,16,11-25
+GM24,San Diego State,13,1560.09745555556,26,0.0974555555558254,6v5,1,8,8,Yes,N/A,N/A,Quick,Direct,GHL,Open,26,Goal,NA,1,Near-side,Near-side Direct,13,17,L,-4,16,11-25
+GM24,San Diego State,14,1645.25745555556,27,25.2574555555557,even,1,22,1,N/A,No,N/A,Fake & Shot,Direct,GLR,Open,10,Goal,NA,1,Cross-cage,Cross-cage Direct,13,17,L,-4,16,11-25
+GM24,San Diego State,15,1724.05745555556,28,44.0574555555561,penalty,1,6,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLR,N/A,NA,Goal,NA,1,N/A,NA,13,17,L,-4,16,11-25
+GM24,San Diego State,16,1895.95745555556,31,35.957455555556,6v5,0,14,4,No,N/A,N/A,Catch & Shot,Skip,GLL,Dropped Back,14,Miss,NA,0,Cross-cage,Cross-cage Skip,13,17,L,-4,16,11-25
+GM24,San Diego State,17,1952.76745555556,32,32.7674555555559,6v5,1,8,8,Yes,N/A,N/A,Quick,Direct,GHC,Dropped Back,9,Goal,NA,1,Center,NA,13,17,L,-4,16,11-25
+GM24,San Diego State,18,1984.31745555556,33,4.31745555555563,even,0,Unknown,Half-court,N/A,No,N/A,Pick-Up & Shot,Direct,Unsure,N/A,1,Miss,NA,0,Unsure,NA,13,17,L,-4,16,11-25
+GM24,San Diego State,19,2380.13745555556,39,40.1374555555558,6v5,1,12,8,Yes,N/A,N/A,Quick,Direct,GHC,Open,11,Goal,NA,1,Center,NA,13,17,L,-4,16,11-25
+GM24,San Diego State,20,2455.14745555556,40,55.1474555555556,even,0,17,1,N/A,No,N/A,Pick-Up & Shot,Direct,GLL,Dropped Back,1,Miss,NA,0,Near-side,Near-side Direct,13,17,L,-4,16,11-25
+GM24,San Diego State,21,2521.09745555556,42,1.09745555555583,6v5,1,12,4,No,N/A,N/A,Catch & Shot,Skip,GLR,Dropped Back,7,Goal,NA,1,Near-side,Near-side Skip,13,17,L,-4,16,11-25
+GM24,San Diego State,22,2968.80745555556,49,28.8074555555559,even,1,3,3,N/A,No,N/A,Catch & Shot,Direct,GHR,Dropped Back,9,Goal,NA,1,Cross-cage,Cross-cage Direct,13,17,L,-4,16,11-25
+GM24,San Diego State,23,3186.20745555556,53,6.2074555555555,7v6,0,12,Half-court,No,No,N/A,Pick-Up & Shot,Skip,GLR,Open,1,Miss,NA,0,N/A,NA,13,17,L,-4,16,11-25
+GM24,San Diego State,24,3376.74745555556,56,16.7474555555555,even,0,5,7,N/A,Yes,Step-Out,N/A,Direct,GHC,Pressured,12,Miss,NA,0,Center,NA,13,17,L,-4,16,11-25
+GM24,San Diego State,25,3578.62745555556,59,38.6274555555556,6v5,0,2,2,No,N/A,N/A,Pick-Up & Shot,Skip,GLR,Dropped Back,1,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,13,17,L,-4,16,11-25
+GM24,San Diego State,26,3612.86745555556,60,12.8674555555558,even,1,6,6,N/A,No,N/A,Pick-Up & Shot,Direct,GHL,Dropped Back,10,Goal,NA,1,Cross-cage,Cross-cage Direct,13,17,L,-4,16,11-25
+GM24,San Diego State,27,3890.16745555556,64,50.1674555555551,even,1,6,6,N/A,No,N/A,Catch & Shot,Direct,GHR,Dropped Back,10,Goal,NA,1,Near-side,Near-side Direct,13,17,L,-4,16,11-25
+GM24,San Diego State,28,4166.07745555555,69,26.0774555555545,even,1,22,8,N/A,No,N/A,Drive,Lob,GHC,Pressured,17,Goal,NA,1,Center,NA,13,17,L,-4,16,11-25
+GM24,San Diego State,29,4212.43745555555,70,12.4374555555542,6v5,0,14,7,Yes,N/A,N/A,Quick,Direct,GHC,Pressured,25,Goalie Save,NA,0,Center,NA,13,17,L,-4,16,11-25
+GM24,San Diego State,30,4230.42745555555,70,30.4274555555548,6v5,0,16,1,No,N/A,N/A,Pick-Up & Shot,Direct,GHR,Dropped Back,8,Miss,NA,0,Cross-cage,Cross-cage Direct,13,17,L,-4,16,11-25
+GM24,San Diego State,31,4249.65745555555,70,49.6574555555544,6v5,1,22,6,No,N/A,N/A,Fake & Shot,Direct,GHC,Dropped Back,14,Goal,NA,1,Center,NA,13,17,L,-4,16,11-25
+GM25,Indiana,1,216.58984,3,36.58984,even,1,5,7,N/A,Yes,Layout,N/A,Direct,GHC,Pressured,14,Goal,NA,1,Center,NA,5,16,L,-11,10,Top 10
+GM25,Indiana,2,328.80984,5,28.80984,even,0,6,7,N/A,Yes,Step-Out,N/A,Direct,GHL,Pressured,8,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,3,386.68984,6,26.68984,6v5,0,12,4,No,N/A,N/A,Catch & Shot,Direct,GLC,Pressured,4,Goalie Save,NA,0,Center,NA,5,16,L,-11,10,Top 10
+GM25,Indiana,4,549.99984,9,9.99984000000006,even,0,22,8,N/A,Yes,Sweep,N/A,Direct,GLC,Pressured,11,Goalie Save,NA,0,Center,NA,5,16,L,-11,10,Top 10
+GM25,Indiana,5,765.19984,12,45.1998399999999,even,0,3,8,N/A,Yes,Backhand,N/A,Direct,GLC,Pressured,11,Goalie Save,NA,0,Center,NA,5,16,L,-11,10,Top 10
+GM25,Indiana,6,869.34984,14,29.34984,even,0,9,3,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,12,Field Block,NA,0,Near-side,Near-side Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,7,897.60984,14,57.60984,even,1,8,8,N/A,Yes,Layout,Drive,Direct,GHC,Pressured,13,Goal,Shot entered goal but was not counted in official score,0,Center,NA,5,16,L,-11,10,Top 10
+GM25,Indiana,8,1153.66984,19,13.66984,6v5,1,6,7,Yes,N/A,N/A,Quick,Direct,GHL,Open,28,Goal,NA,1,Cross-cage,Cross-cage Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,9,1232.16984,20,32.16984,even,0,6,8,N/A,Yes,Backhand,N/A,Skip,GLL,Pressured,6,Goalie Save,NA,0,Near-side,Near-side Skip,5,16,L,-11,10,Top 10
+GM25,Indiana,10,1292.79984,21,32.7998399999999,even,0,6,4,N/A,No,N/A,Catch & Shot,Direct,GHL,Dropped Back,3,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,11,1347.25984,22,27.2598399999999,even,0,10,6,N/A,No,N/A,Catch & Shot,Skip,GLR,Open,1,Miss,NA,0,Near-side,Near-side Skip,5,16,L,-11,10,Top 10
+GM25,Indiana,12,1473.43984,24,33.43984,6v5,0,8,8,Yes,N/A,N/A,Catch & Shot,Direct,GLR,Open,9,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,13,1520.17984,25,20.17984,even,0,8,7,N/A,Yes,Step-Out,N/A,Direct,GHC,Pressured,12,Field Block,NA,0,Center,NA,5,16,L,-11,10,Top 10
+GM25,Indiana,14,1613.56984,26,53.5698400000001,6v5,0,3,3,No,N/A,N/A,Fake & Shot,Direct,GLL,Dropped Back,19,Goalie Save,NA,0,Near-side,Near-side Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,15,2225.97984,37,5.97983999999997,even,0,10,4,N/A,No,N/A,Fake & Shot,Skip,GLL,Dropped Back,7,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,5,16,L,-11,10,Top 10
+GM25,Indiana,16,2285.17984,38,5.17983999999979,even,0,6,4,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,9,Field Block,NA,0,Near-side,Near-side Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,17,2333.15984,38,53.1598400000003,even,1,12,7,N/A,No,N/A,Catch & Shot,Direct,GLR,Open,17,Goal,NA,1,Near-side,Near-side Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,18,2473.56984,41,13.5698400000001,even,0,6,4,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,8,Goalie Save,NA,0,Near-side,Near-side Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,19,2552.69984,42,32.6998400000002,even,1,22,4,N/A,No,N/A,Fake & Shot,Skip,GLR,Dropped Back,7,Goal,NA,1,Near-side,Near-side Skip,5,16,L,-11,10,Top 10
+GM25,Indiana,20,2647.60984,44,7.60984000000008,even,0,3,3,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,7,Field Block,NA,0,Near-side,Near-side Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,21,2919.50984,48,39.5098400000002,6v5,0,2,1,No,N/A,N/A,Fake & Shot,Direct,GLL,Dropped Back,12,Miss,NA,0,Near-side,Near-side Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,22,3008.58984,50,8.5898400000001,penalty,0,22,N/A,N/A,N/A,N/A,Pick-Up & Shot,Direct,GHL,N/A,NA,Miss,NA,0,N/A,NA,5,16,L,-11,10,Top 10
+GM25,Indiana,23,3403.74984,56,43.74984,even,0,14,4,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,5,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,24,3491.92984,58,11.9298399999998,even,0,16,2,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,5,Miss,NA,0,Near-side,Near-side Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,25,3571.17984,59,31.1798399999998,6v5,0,19,8,Yes,N/A,N/A,Catch & Shot,Direct,GHC,Open,28,Goalie Save,NA,0,Center,NA,5,16,L,-11,10,Top 10
+GM25,Indiana,26,3692.87984,61,32.8798400000001,even,0,16,2,N/A,No,N/A,Fake & Shot,Lob,GHC,Dropped Back,2,Goalie Save,NA,0,Center,NA,5,16,L,-11,10,Top 10
+GM25,Indiana,27,3980.24984,66,20.24984,even,0,14,7,N/A,Yes,Step-Out,Quick,Direct,GHL,Pressured,15,Miss,NA,0,Cross-cage,Cross-cage Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,28,4059.97984,67,39.97984,even,0,17,7,N/A,Yes,Step-Out,N/A,Direct,GHL,Pressured,13,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,5,16,L,-11,10,Top 10
+GM25,Indiana,29,4178.62984,69,38.6298399999996,7v6,1,4,5,No,No,N/A,Catch & Shot,Skip,GLR,Dropped Back,2,Goal,NA,1,Near-side,Near-side Skip,5,16,L,-11,10,Top 10
+GM27,Harvard,1,35.267290497,0,35.267290497,even,1,5,7,N/A,Yes,Layout,N/A,Skip,GLL,Pressured,7,Goal,NA,1,Cross-cage,Cross-cage Skip,5,18,L,-13,9,Top 10
+GM27,Harvard,2,92.027290497,1,32.027290497,even,1,8,7,N/A,No,N/A,Drive,Direct,GHL,Open,22,Goal,NA,1,Cross-cage,Cross-cage Direct,5,18,L,-13,9,Top 10
+GM27,Harvard,3,229.927290497,3,49.927290497,6v5,1,3,2,No,N/A,N/A,Fake & Shot,Skip,GLR,Dropped Back,15,Goal,NA,1,Cross-cage,Cross-cage Skip,5,18,L,-13,9,Top 10
+GM27,Harvard,4,768.157290497,12,48.1572904970001,6v5,0,8,6,No,N/A,N/A,Fake & Shot,Direct,GHC,Dropped Back,17,Goalie Save,NA,0,Center,NA,5,18,L,-13,9,Top 10
+GM27,Harvard,5,780.067290497,13,0.0672904970000445,6v5,0,2,1,No,N/A,N/A,Fake & Shot,Direct,GHL,Dropped Back,20,Goalie Save,NA,0,Near-side,Near-side Direct,5,18,L,-13,9,Top 10
+GM27,Harvard,6,846.417290497,14,6.41729049700007,even,0,12,Half-court,N/A,No,N/A,Pick-Up & Shot,Direct,GHC,Dropped Back,1,Goalie Save,NA,0,Center,NA,5,18,L,-13,9,Top 10
+GM27,Harvard,7,1241.727290497,20,41.727290497,6v5,1,6,3,No,N/A,N/A,Pick-Up & Shot,Direct,GLL,Dropped Back,12,Goal,NA,1,Near-side,Near-side Direct,5,18,L,-13,9,Top 10
+GM27,Harvard,8,1538.947290497,25,38.947290497,even,0,6,7,N/A,Yes,Backhand,N/A,Direct,GHC,Pressured,13,Goalie Save,NA,0,Center,NA,5,18,L,-13,9,Top 10
+GM27,Harvard,9,1612.577290497,26,52.5772904969999,even,0,8,5,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,8,Miss,NA,0,Cross-cage,Cross-cage Direct,5,18,L,-13,9,Top 10
+GM27,Harvard,10,1832.517290497,30,32.517290497,even,0,6,6,N/A,No,N/A,Catch & Shot,Direct,GHR,Dropped Back,5,Field Block,NA,0,Near-side,Near-side Direct,5,18,L,-13,9,Top 10
+GM27,Harvard,11,2200.027290497,36,40.0272904969997,even,0,12,4,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Field Block,NA,0,Near-side,Near-side Direct,5,18,L,-13,9,Top 10
+GM27,Harvard,12,2311.347290497,38,31.3472904969999,6v5,0,8,8,Yes,N/A,N/A,Catch & Shot,Direct,GHC,Pressured,NA,Goalie Save,NA,0,Center,NA,5,18,L,-13,9,Top 10
+GM27,Harvard,13,2609.207290497,43,29.2072904969996,even,0,22,7,N/A,No,N/A,Drive,Lob,GHL,Open,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Lob,5,18,L,-13,9,Top 10
+GM27,Harvard,14,2670.377290497,44,30.3772904969996,even,0,6,7,N/A,Yes,Backhand,N/A,Direct,GHR,Pressured,NA,Field Block,NA,0,Near-side,Near-side Direct,5,18,L,-13,9,Top 10
+GM27,Harvard,15,2749.827290497,45,49.8272904969999,6v5,0,9,5,No,N/A,N/A,Catch & Shot,Direct,GLR,Dropped Back,NA,Field Block,NA,0,Near-side,Near-side Direct,5,18,L,-13,9,Top 10
+GM27,Harvard,16,2911.957290497,48,31.9572904969996,even,0,8,8,N/A,Yes,Other,Drive,Direct,GHR,Open,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,5,18,L,-13,9,Top 10
+GM27,Harvard,17,3030.057290497,50,30.0572904969999,6v5,0,10,3,No,N/A,N/A,Catch & Shot,Skip,GLL,Dropped Back,NA,Goalie Save,NA,0,Near-side,Near-side Skip,5,18,L,-13,9,Top 10
+GM27,Harvard,18,3079.977290497,51,19.977290497,even,0,10,Half-court,N/A,No,N/A,Pick-Up & Shot,Direct,GLL,Dropped Back,NA,Miss,NA,0,N/A,NA,5,18,L,-13,9,Top 10
+GM27,Harvard,19,3410.827290497,56,50.8272904969999,6v5,1,2,4,No,N/A,N/A,Fake & Shot,Direct,GLR,Dropped Back,NA,Goal,NA,1,Near-side,Near-side Direct,5,18,L,-13,9,Top 10
+GM27,Harvard,20,3571.827290497,59,31.8272904969999,even,0,8,7,N/A,No,N/A,Drive,Direct,GHL,Open,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,5,18,L,-13,9,Top 10
+GM27,Harvard,21,3865.057290497,64,25.0572904969999,6v5,0,14,2,No,N/A,N/A,Catch & Shot,Skip,GLR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Skip,5,18,L,-13,9,Top 10
+GM27,Harvard,22,3951.057290497,65,51.0572904969999,even,0,16,2,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,5,18,L,-13,9,Top 10
+GM27,Harvard,23,4130.897290497,68,50.8972904970005,6v5,0,4,3,No,N/A,N/A,Catch & Shot,Direct,GHL,Dropped Back,NA,Field Block,NA,0,Near-side,Near-side Direct,5,18,L,-13,9,Top 10
+GM27,Harvard,24,4156.177290497,69,16.1772904970003,even,0,14,Half-court,N/A,No,N/A,Foul & Shot,Lob,GHR,Dropped Back,NA,Miss,NA,0,N/A,NA,5,18,L,-13,9,Top 10
+GM3,Long Beach State,1,138.75,2,18.75,6v5,0,2,2,No,N/A,N/A,Catch & Shot,Direct,GLC,Dropped Back,9,Goalie Save,NA,0,Center,NA,6,19,L,-13,7,Top 10
+GM3,Long Beach State,2,239.63,3,59.63,even,0,11,8,N/A,Yes,Sweep,N/A,Skip,GLC,Pressured,10,Goalie Save,NA,0,Center,NA,6,19,L,-13,7,Top 10
+GM3,Long Beach State,3,387.93,6,27.93,6v5,0,10,2,No,N/A,N/A,Fake & Shot,Direct,Unsure,Dropped Back,13,Field Block,NA,0,Unsure,NA,6,19,L,-13,7,Top 10
+GM3,Long Beach State,4,473.29,7,53.29,even,0,2,2,N/A,No,N/A,Pick-Up & Shot,Direct,GLL,Dropped Back,12,Goalie Save,NA,0,Near-side,Near-side Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,5,535.08,8,55.08,penalty,1,8,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLL,N/A,NA,Goal,NA,1,N/A,NA,6,19,L,-13,7,Top 10
+GM3,Long Beach State,6,610.12,10,10.12,even,0,6,2,N/A,No,N/A,Foul & Shot,Direct,GHL,Dropped Back,5,Miss,NA,0,Near-side,Near-side Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,7,668.86,11,8.86000000000001,even,0,14,2,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,3,Goalie Save,NA,0,Near-side,Near-side Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,8,832.15,13,52.15,even,0,8,3,N/A,No,N/A,Foul & Shot,Skip,GLL,Open,4,Miss,NA,0,Near-side,Near-side Skip,6,19,L,-13,7,Top 10
+GM3,Long Beach State,9,1152.95,19,12.95,6v5,0,10,2,No,N/A,N/A,Fake & Shot,Skip,GLR,Dropped Back,15,Miss,NA,0,Cross-cage,Cross-cage Skip,6,19,L,-13,7,Top 10
+GM3,Long Beach State,10,1259.89,20,59.8900000000001,penalty,0,2,N/A,N/A,N/A,N/A,Pick-Up & Shot,Direct,GHL,N/A,NA,Miss,NA,0,N/A,NA,6,19,L,-13,7,Top 10
+GM3,Long Beach State,11,1436.21,23,56.21,6v5,0,21,2,No,N/A,N/A,Catch & Shot,Skip,GLR,Dropped Back,11,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,6,19,L,-13,7,Top 10
+GM3,Long Beach State,12,1475.69,24,35.6900000000001,even,1,2,8,N/A,No,N/A,Drive,Direct,GHR,Open,NA,Goal,NA,1,Cross-cage,Cross-cage Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,13,1556.8,25,56.8,even,0,8,2,N/A,Yes,Step-Out,N/A,Direct,GHL,Pressured,11,Miss,NA,0,Near-side,Near-side Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,14,1658.96,27,38.96,6v5,1,8,3,No,N/A,N/A,Catch & Shot,Skip,GLR,Dropped Back,20,Goal,NA,1,Cross-cage,Cross-cage Skip,6,19,L,-13,7,Top 10
+GM3,Long Beach State,15,1758.84,29,18.8399999999999,even,0,18,2,N/A,No,N/A,Pick-Up & Shot,Lob,GLC,Open,1,Goalie Save,NA,0,Center,NA,6,19,L,-13,7,Top 10
+GM3,Long Beach State,16,2332.81,38,52.8099999999999,even,0,9,2,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,17,2394.37,39,54.3699999999999,even,0,12,5,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,18,2430,40,30,6v5,0,2,2,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Field Block,NA,0,Cross-cage,Cross-cage Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,19,2471.95,41,11.9499999999998,even,1,10,4,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Goal,NA,1,Cross-cage,Cross-cage Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,20,2790.87,46,30.8699999999999,even,0,12,4,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,21,2816.8,46,56.8000000000002,even,1,11,7,N/A,No,N/A,Drive,Lob,GHR,Open,NA,Goal,NA,1,Near-side,Near-side Lob,6,19,L,-13,7,Top 10
+GM3,Long Beach State,22,2972.07,49,32.0700000000002,even,0,2,6,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,23,3077.89,51,17.8899999999999,even,0,10,Half-court,N/A,No,N/A,Pick-Up & Shot,Direct,Unsure,Unsure,NA,Unsure,NA,0,Unsure,NA,6,19,L,-13,7,Top 10
+GM3,Long Beach State,24,3342.28,55,42.2800000000002,6v5,0,14,2,No,N/A,N/A,Catch & Shot,Skip,GLR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Skip,6,19,L,-13,7,Top 10
+GM3,Long Beach State,25,3356.94,55,56.94,6v5,0,6,2,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Field Block,NA,0,Cross-cage,Cross-cage Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,26,3494.78,58,14.7800000000002,6v5,0,6,5,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Field Block,NA,0,Near-side,Near-side Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,27,3597.18,59,57.1799999999998,even,0,3,4,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Goalie Save,NA,0,Near-side,Near-side Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,28,3706.88,61,46.8800000000001,6v5,0,16,8,No,N/A,N/A,Fake & Shot,Direct,GHC,Open,NA,Goalie Save,NA,0,Center,NA,6,19,L,-13,7,Top 10
+GM3,Long Beach State,29,3904.71,65,4.71000000000004,even,0,4,5,N/A,No,N/A,Pick-Up & Shot,Direct,GHL,Unsure,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,30,3973.97,66,13.9699999999998,even,0,17,7,N/A,Yes,Step-Out,N/A,Direct,GHC,Pressured,NA,Miss,NA,0,Center,NA,6,19,L,-13,7,Top 10
+GM3,Long Beach State,31,4178.84,69,38.8400000000001,6v5,1,18,8,Yes,N/A,N/A,Quick,Direct,GHL,Open,NA,Goal,NA,1,Near-side,Near-side Direct,6,19,L,-13,7,Top 10
+GM3,Long Beach State,32,4340.66,72,20.6599999999999,7v6,0,2,3,N/A,No,N/A,Catch & Shot,Skip,GHL,Dropped Back,NA,Field Block,NA,0,Near-side,Near-side Skip,6,19,L,-13,7,Top 10
+GM33,CMS,1,124.72016566,2,4.72016566000001,even,0,5,7,N/A,Yes,Layout,N/A,Direct,GHR,Pressured,NA,Miss,NA,0,Near-side,Near-side Direct,10,5,W,5,NA,Unranked
+GM33,CMS,2,270.51016566,4,30.51016566,even,0,6,6,N/A,No,N/A,Pick-Up & Shot,Direct,GHL,Open,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,10,5,W,5,NA,Unranked
+GM33,CMS,3,370.55016566,6,10.55016566,6v5,1,2,6,No,N/A,N/A,Catch & Shot,Direct,GHL,Open,NA,Goal,NA,1,Cross-cage,Cross-cage Direct,10,5,W,5,NA,Unranked
+GM33,CMS,4,525.84016566,8,45.8401656600001,even,0,7,3,N/A,No,N/A,Foul & Shot,Skip,GLL,Dropped Back,NA,Miss,NA,0,Near-side,Near-side Skip,10,5,W,5,NA,Unranked
+GM33,CMS,5,660.75016566,11,0.750165659999993,even,1,22,8,N/A,No,N/A,Drive,Direct,GHL,Open,NA,Goal,NA,1,Near-side,Near-side Direct,10,5,W,5,NA,Unranked
+GM33,CMS,6,977.80016566,16,17.8001656599999,penalty,1,6,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLL,N/A,NA,Goal,NA,1,N/A,NA,10,5,W,5,NA,Unranked
+GM33,CMS,7,1108.50016566,18,28.50016566,6v5,0,6,5,No,N/A,N/A,Catch & Shot,Direct,GHC,Dropped Back,NA,Miss,NA,0,Center,NA,10,5,W,5,NA,Unranked
+GM33,CMS,8,1116.25016566,18,36.25016566,6v5,1,5,7,Yes,N/A,N/A,Quick,Direct,GHR,Open,NA,Goal,NA,1,Near-side,Near-side Direct,10,5,W,5,NA,Unranked
+GM33,CMS,9,1163.70016566,19,23.70016566,even,0,8,7,N/A,No,N/A,Drive,Direct,GHL,Open,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,10,5,W,5,NA,Unranked
+GM33,CMS,10,1314.09016566,21,54.0901656599999,even,0,2,8,N/A,Yes,Backhand,Drive,Direct,GHR,Pressured,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,10,5,W,5,NA,Unranked
+GM33,CMS,11,1384.03016566,23,4.03016566000019,6v5,0,3,5,No,N/A,N/A,Fake & Shot,Skip,GLR,Dropped Back,NA,Goalie Save,NA,0,Near-side,Near-side Skip,10,5,W,5,NA,Unranked
+GM33,CMS,12,1483.88016566,24,43.8801656600001,6v5,0,10,4,No,N/A,N/A,Catch & Shot,Direct,GHL,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,10,5,W,5,NA,Unranked
+GM33,CMS,13,1605.86016566,26,45.8601656599999,even,1,6,8,N/A,No,N/A,Drive,Direct,GHR,Open,NA,Goal,NA,1,Cross-cage,Cross-cage Direct,10,5,W,5,NA,Unranked
+GM33,CMS,14,2148.59016566,35,48.5901656599999,6v5,0,8,6,No,N/A,N/A,Catch & Shot,Direct,GLL,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,10,5,W,5,NA,Unranked
+GM33,CMS,15,2204.70016566,36,44.70016566,even,1,2,7,N/A,Yes,Step-Out,Drive,Direct,GHR,Pressured,NA,Goal,NA,1,Near-side,Near-side Direct,10,5,W,5,NA,Unranked
+GM33,CMS,16,2358.70016566,39,18.70016566,6v5,1,7,8,Yes,N/A,N/A,Catch & Shot,Direct,GHR,Open,NA,Goal,NA,1,Cross-cage,Cross-cage Direct,10,5,W,5,NA,Unranked
+GM33,CMS,17,2525.73016566,42,5.73016565999978,even,1,2,4,N/A,No,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Goal,NA,1,Near-side,Near-side Direct,10,5,W,5,NA,Unranked
+GM33,CMS,18,2648.02016566,44,8.02016565999975,even,1,5,7,N/A,Yes,Layout,N/A,Direct,GHC,Pressured,NA,Goal,NA,1,Center,NA,10,5,W,5,NA,Unranked
+GM33,CMS,19,2715.61016566,45,15.6101656599999,even,1,9,8,N/A,No,N/A,Drive,Direct,GHC,Open,NA,Goal,NA,1,Center,NA,10,5,W,5,NA,Unranked
+GM33,CMS,20,3371.90016566,56,11.9001656599999,even,0,8,7,N/A,Yes,Other,Quick,Direct,GHL,Pressured,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,10,5,W,5,NA,Unranked
+GM33,CMS,21,3523.28016566,58,43.28016566,even,0,7,3,N/A,No,N/A,Fake & Shot,Lob,GHR,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Lob,10,5,W,5,NA,Unranked
+GM33,CMS,22,3811.78016566,63,31.78016566,even,0,19,7,N/A,Yes,Other,Quick,Skip,GLL,Open,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,10,5,W,5,NA,Unranked
+GM35,CMS,1,121.963997664,2,1.963997664,even,0,6,7,N/A,Yes,Step-Out,N/A,Direct,GLL,Pressured,14,Miss,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,2,180.373997664,3,0.373997664000001,even,1,2,3,N/A,No,N/A,Fake & Shot,Direct,GLR,Dropped Back,9,Goal,NA,1,Cross-cage,Cross-cage Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,3,311.173997664,5,11.173997664,even,1,5,7,N/A,Yes,Other,N/A,Skip,GLR,Open,10,Goal,NA,1,Near-side,Near-side Skip,10,14,L,-4,NA,Unranked
+GM35,CMS,4,484.553997664,8,4.55399766400001,6v5,1,10,6,N/A,N/A,N/A,Catch & Shot,Direct,GHL,Dropped Back,15,Goal,NA,1,Cross-cage,Cross-cage Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,5,1000.493997664,16,40.493997664,6v5,0,2,3,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,14,Miss,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,6,1048.543997664,17,28.543997664,even,0,5,7,N/A,Yes,Step-Out,N/A,Direct,GLL,Pressured,15,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,7,1174.083997664,19,34.083997664,6v5,0,8,6,No,N/A,N/A,Fake & Shot,Direct,GHL,Dropped Back,27,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,8,1198.303997664,19,58.303997664,6v5,0,8,6,No,N/A,N/A,Catch & Shot,Direct,GLR,Dropped Back,18,Goalie Save,NA,0,Near-side,Near-side Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,9,1208.173997664,20,8.1739976639999,6v5,1,2,4,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,23,Goal,NA,1,Near-side,Near-side Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,10,1554.133997664,25,54.1339976639999,even,0,2,4,N/A,No,N/A,Foul & Shot,Skip,GLR,Dropped Back,3,Miss,NA,0,Near-side,Near-side Skip,10,14,L,-4,NA,Unranked
+GM35,CMS,11,1714.063997664,28,34.063997664,6v5,0,22,3,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,6,Miss,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,12,2188.553997664,36,28.5539976639998,even,0,6,6,N/A,No,N/A,Catch & Shot,Direct,GHL,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,13,2446.643997664,40,46.6439976639999,even,0,8,6,N/A,No,N/A,Pick-Up & Shot,Direct,GHL,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,14,2609.693997664,43,29.6939976639997,6v5,1,8,7,Yes,N/A,N/A,Quick,Skip,GLL,Open,NA,Goal,NA,1,Cross-cage,Cross-cage Skip,10,14,L,-4,NA,Unranked
+GM35,CMS,15,2705.863997664,45,5.86399766399973,even,0,3,5,N/A,No,N/A,Fake & Shot,Skip,GLC,Dropped Back,NA,Goalie Save,NA,0,Center,NA,10,14,L,-4,NA,Unranked
+GM35,CMS,16,2869.313997664,47,49.313997664,penalty,1,8,N/A,N/A,N/A,N/A,Pick-Up & Shot,Direct,GLL,N/A,NA,Goal,NA,1,N/A,NA,10,14,L,-4,NA,Unranked
+GM35,CMS,17,2992.053997664,49,52.0539976639998,6v5,1,6,7,Yes,N/A,N/A,Quick,Direct,GHC,Pressured,NA,Goal,NA,1,Center,NA,10,14,L,-4,NA,Unranked
+GM35,CMS,18,3275.373997664,54,35.3739976639999,even,0,8,7,N/A,Yes,Other,Catch & Shot,Direct,GHR,Pressured,NA,Goalie Save,NA,0,Near-side,Near-side Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,19,3309.153997664,55,9.15399766399969,even,0,7,2,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,20,3400.433997664,56,40.4339976639999,penalty,0,8,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GHC,N/A,NA,Miss,NA,0,Center,NA,10,14,L,-4,NA,Unranked
+GM35,CMS,21,3611.523997664,60,11.523997664,even,0,2,2,N/A,No,N/A,Foul & Shot,Direct,GHR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,22,3687.633997664,61,27.6339976640002,even,1,8,7,N/A,Yes,Other,Quick,Direct,GHL,Pressured,NA,Goal,NA,1,Cross-cage,Cross-cage Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,23,3764.963997664,62,44.9639976640001,6v5,1,8,4,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Goal,NA,1,Near-side,Near-side Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,24,4038.463997664,67,18.4639976640001,penalty,0,2,N/A,N/A,N/A,N/A,Pick-Up & Shot,Direct,GHR,N/A,NA,Miss,NA,0,N/A,NA,10,14,L,-4,NA,Unranked
+GM35,CMS,25,4132.843997664,68,52.8439976640002,6v5,1,6,6,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Goal,NA,1,Near-side,Near-side Direct,10,14,L,-4,NA,Unranked
+GM35,CMS,26,4249.603997664,70,49.6039976639995,even,0,8,3,N/A,No,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Field Block,NA,0,Cross-cage,Cross-cage Direct,10,14,L,-4,NA,Unranked
+GM4,San Diego State,1,126.020261183,2,6.020261183,even,0,2,5,N/A,No,N/A,Foul & Shot,Lob,GHL,Open,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Lob,9,12,L,-3,16,11-25
+GM4,San Diego State,2,176.990261183,2,56.990261183,even,0,12,7,N/A,No,N/A,Drive,Direct,GHR,Open,NA,Goalie Save,NA,0,Near-side,Near-side Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,3,188.470261183,3,8.47026118299999,even,0,9,4,N/A,No,N/A,Fake & Shot,Direct,GHC,Dropped Back,NA,Goalie Save,NA,0,Center,NA,9,12,L,-3,16,11-25
+GM4,San Diego State,4,465.250261183,7,45.250261183,even,0,2,3,N/A,No,N/A,Fake & Shot,Direct,GLR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,5,508.960261183,8,28.960261183,even,0,6,8,N/A,No,N/A,Pick-Up & Shot,Direct,GHL,Pressured,NA,Miss,NA,0,Near-side,Near-side Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,6,603.530261183,10,3.53026118299999,even,0,2,7,N/A,Yes,Step-Out,N/A,Direct,GHR,Pressured,NA,Goalie Save,NA,0,Near-side,Near-side Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,7,664.420261183,11,4.42026118299998,6v5,0,2,5,No,N/A,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Field Block,NA,0,Cross-cage,Cross-cage Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,8,829.030261183,13,49.030261183,even,0,21,3,N/A,No,N/A,Pick-Up & Shot,Direct,GLR,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,9,1138.700261183,18,58.7002611830001,even,0,9,4,N/A,No,N/A,Pick-Up & Shot,Lob,GHL,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Lob,9,12,L,-3,16,11-25
+GM4,San Diego State,10,1195.580261183,19,55.580261183,even,1,9,7,N/A,No,N/A,Drive,Direct,GLR,Open,NA,Goal,NA,1,Near-side,Near-side Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,11,1252.010261183,20,52.010261183,even,1,21,7,N/A,Yes,N/A,Quick,Direct,GHL,Open,NA,Goal,NA,1,Cross-cage,Cross-cage Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,12,1336.670261183,22,16.6702611830001,even,0,6,5,N/A,No,N/A,Foul & Shot,Direct,GHL,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,13,1610.510261183,26,50.510261183,6v5,1,7,6,No,N/A,N/A,Pick-Up & Shot,Direct,GHL,Dropped Back,NA,Goal,NA,1,Cross-cage,Cross-cage Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,14,1718.680261183,28,38.6802611830001,6v5,0,12,4,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Goalie Save,NA,0,Near-side,Near-side Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,15,1775.220261183,29,35.220261183,even,0,8,6,N/A,No,N/A,Pick-Up & Shot,Direct,GLL,Open,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,16,1949.220261183,32,29.220261183,7v6,1,2,4,No,No,N/A,Fake & Shot,Direct,GLR,Dropped Back,NA,Goal,NA,1,Near-side,Near-side Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,17,2384.670261183,39,44.6702611830001,6v5,0,10,2,No,N/A,N/A,Pick-Up & Shot,Skip,GLR,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,9,12,L,-3,16,11-25
+GM4,San Diego State,18,2461.080261183,41,1.08026118299995,even,0,2,6,N/A,No,N/A,Pick-Up & Shot,Direct,GLR,Dropped Back,NA,Miss,NA,0,Near-side,Near-side Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,19,2585.890261183,43,5.89026118299989,penalty,0,12,N/A,N/A,N/A,N/A,Pick-Up & Shot,Direct,GLL,N/A,NA,Miss,NA,0,N/A,NA,9,12,L,-3,16,11-25
+GM4,San Diego State,20,2726.480261183,45,26.480261183,6v5,1,5,4,Yes,N/A,N/A,Catch & Shot,Skip,GLR,Dropped Back,NA,Goal,NA,1,Near-side,Near-side Skip,9,12,L,-3,16,11-25
+GM4,San Diego State,21,3047.350261183,50,47.3502611829999,penalty,1,8,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLL,N/A,NA,Goal,NA,1,N/A,NA,9,12,L,-3,16,11-25
+GM4,San Diego State,22,3115.780261183,51,55.7802611830002,even,1,11,7,N/A,Yes,Backhand,N/A,Direct,GHC,Pressured,NA,Goal,NA,1,Center,NA,9,12,L,-3,16,11-25
+GM4,San Diego State,23,3215.350261183,53,35.3502611829999,even,0,Unknown,Half-court,N/A,N/A,N/A,Pick-Up & Shot,Direct,Unsure,Open,NA,Miss,NA,0,Unsure,NA,9,12,L,-3,16,11-25
+GM4,San Diego State,24,3498.360261183,58,18.3602611830001,penalty,1,8,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLL,N/A,NA,Goal,NA,1,N/A,NA,9,12,L,-3,16,11-25
+GM4,San Diego State,25,3536.370261183,58,56.3702611829999,even,0,8,7,N/A,Yes,Other,Drive,Direct,GHC,Open,NA,Goalie Save,NA,0,Center,NA,9,12,L,-3,16,11-25
+GM4,San Diego State,26,3653.350261183,60,53.3502611829999,6v5,0,2,3,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,27,3767.510261183,62,47.5102611829998,even,0,14,1,N/A,No,N/A,Fake & Shot,Skip,GLL,Dropped Back,NA,Miss,NA,0,Near-side,Near-side Skip,9,12,L,-3,16,11-25
+GM4,San Diego State,28,3985.610261183,66,25.6102611830001,even,0,10,3,N/A,No,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,29,4088.400261183,68,8.40026118300011,even,0,11,7,N/A,Yes,Backhand,Drive,Direct,GHC,Pressured,NA,Goalie Save,NA,0,Center,NA,9,12,L,-3,16,11-25
+GM4,San Diego State,30,4162.320261183,69,22.3202611830002,7v6,1,8,5,No,No,N/A,Catch & Shot,Skip,GLL,Dropped Back,NA,Goal,NA,1,Cross-cage,Cross-cage Skip,9,12,L,-3,16,11-25
+GM4,San Diego State,31,4345.580261183,72,25.5802611830004,7v6,0,10,3,No,No,N/A,Catch & Shot,Direct,GHL,Dropped Back,NA,Miss,NA,0,Near-side,Near-side Direct,9,12,L,-3,16,11-25
+GM4,San Diego State,32,4389.990261183,73,9.99026118300026,even,0,10,Half-court,N/A,N/A,N/A,Pick-Up & Shot,Unsure,Unsure,Dropped Back,NA,Miss,NA,0,Unsure,NA,9,12,L,-3,16,11-25
+GM5,CMS,1,188.671977777778,3,8.67197777777776,even,1,8,7,N/A,No,N/A,Drive,Skip,GLL,Open,NA,Goal,NA,1,Cross-cage,Cross-cage Skip,5,10,L,-5,NA,Unranked
+GM5,CMS,2,267.661977777778,4,27.6619777777778,even,0,6,8,N/A,Yes,Step-Out,N/A,Direct,GHC,Pressured,NA,Miss,NA,0,Center,NA,5,10,L,-5,NA,Unranked
+GM5,CMS,3,410.471977777778,6,50.4719777777779,even,0,6,4,N/A,No,N/A,Foul & Shot,Direct,GHL,Dropped Back,1,Miss,NA,0,Cross-cage,Cross-cage Direct,5,10,L,-5,NA,Unranked
+GM5,CMS,4,458.621977777778,7,38.6219777777778,6v5,0,6,2,No,N/A,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Goalie Save,NA,0,Near-side,Near-side Direct,5,10,L,-5,NA,Unranked
+GM5,CMS,5,476.251977777778,7,56.2519777777778,6v5,1,8,4,No,N/A,N/A,Fake & Shot,Skip,GLL,Dropped Back,NA,Goal,NA,1,Cross-cage,Cross-cage Skip,5,10,L,-5,NA,Unranked
+GM5,CMS,6,598.721977777778,9,58.7219777777777,even,0,12,6,N/A,No,N/A,Drive,Direct,GHL,Open,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,5,10,L,-5,NA,Unranked
+GM5,CMS,7,650.151977777778,10,50.1519777777777,even,0,11,8,N/A,Yes,Other,Pick-Up & Shot,Direct,GHL,Open,NA,Goalie Save,NA,0,Near-side,Near-side Direct,5,10,L,-5,NA,Unranked
+GM5,CMS,8,955.031977777778,15,55.0319777777776,6v5,0,2,4,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Goalie Save,NA,0,Near-side,Near-side Direct,5,10,L,-5,NA,Unranked
+GM5,CMS,9,1162.72197777778,19,22.7219777777775,even,0,14,3,N/A,No,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Miss,NA,0,Near-side,Near-side Direct,5,10,L,-5,NA,Unranked
+GM5,CMS,10,1171.74197777778,19,31.7419777777775,even,0,14,7,N/A,No,N/A,Catch & Shot,Skip,GLC,Open,NA,Goalie Save,NA,0,Center,NA,5,10,L,-5,NA,Unranked
+GM5,CMS,11,1244.28197777778,20,44.2819777777779,penalty,1,8,N/A,N/A,N/A,N/A,Pick-Up & Shot,Skip,GLL,N/A,NA,Goal,NA,1,N/A,NA,5,10,L,-5,NA,Unranked
+GM5,CMS,12,1327.30197777778,22,7.30197777777789,6v5,0,14,2,No,N/A,N/A,Fake & Shot,Skip,GLR,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Skip,5,10,L,-5,NA,Unranked
+GM5,CMS,13,1432.31197777778,23,52.3119777777781,6v5,0,12,4,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,NA,Miss,NA,0,Near-side,Near-side Direct,5,10,L,-5,NA,Unranked
+GM5,CMS,14,1495.16197777778,24,55.1619777777778,even,0,11,8,N/A,Yes,Backhand,N/A,Skip,GLR,Pressured,NA,Miss,NA,0,Cross-cage,Cross-cage Skip,5,10,L,-5,NA,Unranked
+GM5,CMS,15,1528.07197777778,25,28.0719777777781,6v5,1,2,3,No,N/A,N/A,Drive,Lob,GHC,Open,NA,Goal,NA,1,Center,NA,5,10,L,-5,NA,Unranked
+GM5,CMS,16,1992.66197777778,33,12.6619777777776,even,0,11,8,N/A,Yes,Step-Out,N/A,Direct,GHC,Pressured,NA,Goalie Save,NA,0,Center,NA,5,10,L,-5,NA,Unranked
+GM5,CMS,17,2087.11197777778,34,47.1119777777776,6v5,0,8,2,No,N/A,N/A,Catch & Shot,Skip,GLL,Dropped Back,NA,Field Block,NA,0,Near-side,Near-side Skip,5,10,L,-5,NA,Unranked
+GM5,CMS,18,2402.95197777778,40,2.9519777777773,6v5,0,2,4,No,N/A,N/A,Fake & Shot,Skip,GLR,Dropped Back,NA,Miss,NA,0,Near-side,Near-side Skip,5,10,L,-5,NA,Unranked
+GM5,CMS,19,2471.37197777778,41,11.3719777777774,even,1,7,6,N/A,No,N/A,Fake & Shot,Lob,GHL,Dropped Back,NA,Goal,NA,1,Cross-cage,Cross-cage Lob,5,10,L,-5,NA,Unranked
+GM5,CMS,20,2532.54197777778,42,12.5419777777774,6v5,1,14,8,No,N/A,N/A,Catch & Shot,Skip,GLL,Open,NA,Goal,Shot entered goal but was not counted in official score,0,Near-side,Near-side Skip,5,10,L,-5,NA,Unranked
+GM5,CMS,21,2648.85197777778,44,8.85197777777739,6v5,0,2,2,No,N/A,N/A,Pick-Up & Shot,Skip,GLR,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Skip,5,10,L,-5,NA,Unranked
+GM5,CMS,22,2717.82197777778,45,17.8219777777772,even,0,5,7,N/A,Yes,Step-Out,N/A,Direct,Unsure,Pressured,NA,Field Block,NA,0,Unsure,NA,5,10,L,-5,NA,Unranked
+GM5,CMS,23,2955.63197777778,49,15.6319777777776,6v5,0,12,2,No,N/A,N/A,Fake & Shot,Direct,GLR,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,5,10,L,-5,NA,Unranked
+GM5,CMS,24,3079.82197777778,51,19.8219777777772,6v5,0,12,6,No,N/A,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Field Block,NA,0,Cross-cage,Cross-cage Direct,5,10,L,-5,NA,Unranked
+GM5,CMS,25,3120.17197777778,52,0.171977777777556,even,0,11,7,N/A,Yes,Sweep,N/A,Direct,GHL,Pressured,NA,Miss,NA,0,Cross-cage,Cross-cage Direct,5,10,L,-5,NA,Unranked
+GM5,CMS,26,3354.73197777778,55,54.7319777777775,even,0,14,4,N/A,No,N/A,Catch & Shot,Skip,GLL,Dropped Back,NA,Miss,NA,0,Cross-cage,Cross-cage Skip,5,10,L,-5,NA,Unranked
+GM5,CMS,27,3536.00197777778,58,56.0019777777775,6v5,0,8,5,No,N/A,N/A,Fake & Shot,Direct,GHL,Dropped Back,NA,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,5,10,L,-5,NA,Unranked
+GM5,CMS,28,3788.17197777778,63,8.17197777777756,7v6,0,6,2,N/A,No,N/A,Pick-Up & Shot,Direct,GLL,Dropped Back,NA,Field Block,NA,0,Near-side,Near-side Direct,5,10,L,-5,NA,Unranked
+GM9,Marist,1,506.760412489,8,26.760412489,penalty,0,12,N/A,N/A,N/A,N/A,Pick-Up & Shot,Direct,GHL,N/A,NA,Goalie Save,NA,0,N/A,NA,9,15,L,-6,20,11-25
+GM9,Marist,2,610.610412489,10,10.6104124889999,6v5,0,22,7,Yes,N/A,N/A,Quick,Direct,GHC,Pressured,5,Goalie Save,NA,0,Center,NA,9,15,L,-6,20,11-25
+GM9,Marist,3,692.460412489,11,32.460412489,6v5,1,6,4,No,N/A,N/A,Pick-Up & Shot,Skip,GLR,Dropped Back,12,Goal,NA,1,Near-side,Near-side Skip,9,15,L,-6,20,11-25
+GM9,Marist,4,1009.550412489,16,49.550412489,even,1,6,7,N/A,Yes,Step-Out,N/A,Skip,GLL,Pressured,15,Goal,NA,1,Cross-cage,Cross-cage Skip,9,15,L,-6,20,11-25
+GM9,Marist,5,1062.630412489,17,42.630412489,even,0,14,1,N/A,No,N/A,Fake & Shot,Skip,GLC,Dropped Back,16,Goalie Save,NA,0,Center,NA,9,15,L,-6,20,11-25
+GM9,Marist,6,1125.410412489,18,45.410412489,6v5,0,6,4,No,N/A,N/A,Pick-Up & Shot,Direct,GHL,Dropped Back,15,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,9,15,L,-6,20,11-25
+GM9,Marist,7,1142.040412489,19,2.04041248899989,6v5,0,10,6,No,N/A,N/A,Fake & Shot,Direct,GHL,Dropped Back,24,Goalie Save,NA,0,Cross-cage,Cross-cage Direct,9,15,L,-6,20,11-25
+GM9,Marist,8,1289.260412489,21,29.2604124889999,6v5,0,11,8,Yes,N/A,N/A,Quick,Skip,GLL,Open,21,Goalie Save,NA,0,Near-side,Near-side Skip,9,15,L,-6,20,11-25
+GM9,Marist,9,1323.720412489,22,3.72041248899995,6v5,1,12,4,No,N/A,N/A,Catch & Shot,Direct,GHR,Dropped Back,17,Goal,NA,1,Near-side,Near-side Direct,9,15,L,-6,20,11-25
+GM9,Marist,10,1405.400412489,23,25.400412489,6v5,1,22,6,No,N/A,N/A,Catch & Shot,Direct,GHC,Dropped Back,25,Goal,NA,1,Center,NA,9,15,L,-6,20,11-25
+GM9,Marist,11,1628.720412489,27,8.72041248899995,penalty,1,22,N/A,N/A,N/A,N/A,Pick-Up & Shot,Direct,GHL,N/A,NA,Goal,NA,1,N/A,NA,9,15,L,-6,20,11-25
+GM9,Marist,12,1967.920412489,32,47.920412489,even,0,7,2,N/A,No,N/A,Fake & Shot,Lob,GHR,Dropped Back,1,Miss,NA,0,Cross-cage,Cross-cage Lob,9,15,L,-6,20,11-25
+GM9,Marist,13,2340.590412489,39,0.5904124890003,even,0,2,2,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,5,Field Block,NA,0,Cross-cage,Cross-cage Direct,9,15,L,-6,20,11-25
+GM9,Marist,14,2464.640412489,41,4.64041248900003,6v5,1,2,3,No,N/A,N/A,Fake & Shot,Direct,GHR,Dropped Back,26,Goal,NA,1,Cross-cage,Cross-cage Direct,9,15,L,-6,20,11-25
+GM9,Marist,15,2585.220412489,43,5.22041248900041,even,0,12,4,N/A,No,N/A,Fake & Shot,Direct,GHC,Dropped Back,6,Goalie Save,NA,0,Center,NA,9,15,L,-6,20,11-25
+GM9,Marist,16,2617.070412489,43,37.0704124890003,even,0,6,8,N/A,Yes,Backhand,N/A,Direct,GHC,Pressured,18,Goalie Save,NA,0,Center,NA,9,15,L,-6,20,11-25
+GM9,Marist,17,2696.370412489,44,56.370412489,even,1,6,4,N/A,No,N/A,Pick-Up & Shot,Skip,GLL,Dropped Back,8,Goal,NA,1,Cross-cage,Cross-cage Skip,9,15,L,-6,20,11-25
+GM9,Marist,18,2877.460412489,47,57.4604124890002,even,1,5,7,N/A,Yes,Backhand,N/A,Direct,GHL,Pressured,14,Goal,NA,1,Cross-cage,Cross-cage Direct,9,15,L,-6,20,11-25
+GM9,Marist,19,3003.050412489,50,3.05041248900034,even,1,14,5,N/A,No,N/A,Catch & Shot,Direct,GHL,Dropped Back,12,Goal,NA,1,Cross-cage,Cross-cage Direct,9,15,L,-6,20,11-25
+GM9,Marist,20,3161.200412489,52,41.200412489,even,0,21,4,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,9,Goalie Save,NA,0,Near-side,Near-side Direct,9,15,L,-6,20,11-25
+GM9,Marist,21,3563.120412489,59,23.120412489,even,0,22,4,N/A,No,N/A,Pick-Up & Shot,Direct,GHL,Dropped Back,6,Miss,NA,0,Cross-cage,Cross-cage Direct,9,15,L,-6,20,11-25
+GM9,Marist,22,3650.610412489,60,50.6104124889998,even,0,7,3,N/A,No,N/A,Fake & Shot,Direct,GHR,Dropped Back,9,Miss,NA,0,Cross-cage,Cross-cage Direct,9,15,L,-6,20,11-25
+GM9,Marist,23,3821.540412489,63,41.5404124890001,even,0,11,7,N/A,Yes,Backhand,N/A,Direct,GLR,Pressured,5,Goalie Save,NA,0,Near-side,Near-side Direct,9,15,L,-6,20,11-25
+GM9,Marist,24,3905.810412489,65,5.8104124890001,even,0,10,4,N/A,No,N/A,Catch & Shot,Direct,Unsure,Dropped Back,7,Field Block,NA,0,Unsure,NA,9,15,L,-6,20,11-25
+GM9,Marist,25,4024.710412489,67,4.71041248900019,even,0,6,4,N/A,No,N/A,Pick-Up & Shot,Direct,GHR,Pressured,1,Field Block,NA,0,Near-side,Near-side Direct,9,15,L,-6,20,11-25
+GM9,Marist,26,4049.230412489,67,29.2304124890002,even,0,9,4,N/A,No,N/A,Fake & Shot,Direct,GHR,Pressured,19,Field Block,NA,0,Near-side,Near-side Direct,9,15,L,-6,20,11-25
+GM9,Marist,27,4107.820412489,68,27.8204124889999,even,0,6,5,N/A,No,N/A,Pick-Up & Shot,Direct,Unsure,Dropped Back,1,Field Block,NA,0,Unsure,NA,9,15,L,-6,20,11-25
+GM9,Marist,28,4254.670412489,70,54.6704124890002,even,0,4,5,N/A,No,N/A,Fake & Shot,Lob,GHC,Dropped Back,7,Goalie Save,NA,0,Center,NA,9,15,L,-6,20,11-25

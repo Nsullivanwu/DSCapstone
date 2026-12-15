@@ -1,8 +1,3 @@
-data/raw/
-data/processed/
-video/
-SportsCode User Data/
-
 *.xlsx
 *.numbers
 
@@ -10,8 +5,20 @@ SportsCode User Data/
 .RData
 .Rapp.history
 .Rproj.user/
+.httr-oauth
+
 .DS_Store
 
+.quarto/
 Project Draft_files/
+
 GM10 - PPvsSJSU/
 GM1_PPvsUCSD_manual_V1/
+GM1_PPvsUCSD_final/
+video/
+SportsCode User Data/
+data/*
+!data/processed/
+data/processed/*
+!data/processed/ppwwp_shots_2026.csv
+!data/processed/ppwwp_shots_2026.rds

@@ -19,7 +19,6 @@ tagged_actions <- read_csv(file_csv) |>
     code = Row,
     duration_time_sec = Duration
   )
-View(tagged_actions)
 
 # Keep PP Shots
 pp_shots <- tagged_actions |>
@@ -31,14 +30,12 @@ pp_shots <- tagged_actions |>
     start_time_sec = start_time %% 60
   )
 # sort by time
-View(pp_shots)
 nrow(pp_shots)
 # 27 PP shots 
 
 # mark GOALS from pp shots 
 pp_goals <- tagged_actions |>
   filter(code == "PP Goals")
-View(pp_goals)
 nrow(pp_goals)
 # 13 PP goals
 
@@ -54,8 +51,6 @@ pp_shots <- pp_shots |>
     )
   ) |>
   ungroup()
-
-View(pp_shots)
 count(pp_shots, goal)
 # 13 goals, 14 non-goals 
 
@@ -225,7 +220,7 @@ shot_type_options <- c(
   "Direct", "Skip", "Lob", "Other", "Unsure"
 )
 shot_prep_options <- c(
-  "Catch & Shot", "Quick", "Fake & Shot", "Foul & Shot", "Pick-Up & Shot", "Other", "N/A"
+  "Catch & Shot", "Quick", "Fake & Shot", "Foul & Shot", "Pick-Up & Shot", "Drive", "Other", "N/A"
 )
 center_move_options <- c(
   "Sweep", "Backhand", "Layout", "Step-Out", "Other", "Unsure", "N/A"
@@ -336,7 +331,7 @@ dataValidation(
   cols = 14,
   rows = 2:last_row,
   type = "list",
-  value = "'Lists'!$F$2:$F$8"
+  value = "'Lists'!$F$2:$F$9"
 )
 
 # shot type drop down
