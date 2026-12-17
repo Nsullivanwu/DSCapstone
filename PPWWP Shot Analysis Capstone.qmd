@@ -1,0 +1,424 @@
+---
+title: "Improving Shot Analysis for Pomona-Pitzer Women's Water Polo"
+author: "Natalie Sullivan Wu"
+date: "December 15, 2026"
+format: 
+  pdf:
+    toc: true
+    toc-depth: 2
+    embed-resources: true
+    indent: true
+bibliography: references.bib 
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+#| label: setup
+#| include: false
+
+library(tidyverse)
+library(knitr)
+
+shots <- readRDS("data/processed/ppwwp_shots_2026.rds") |>
+  mutate(
+    game_margin = abs(pp_score - opp_score)
+  )
+```
+
+# Introduction
+
+Modern sports rely on statistical analyses gathered from video, becoming a standard in mainstream sports such as football and basketball. However, smaller sports typically lack in this area; water polo being an example of this. With the commoditization of technology, Pomona-Pitzer Women’s Water Polo (PPWWP) has been able to affordably capture and coded game film in Hudl Sportscode over the last several seasons, recording events such as shot attempts and goals. Even though those statistical counts are easy to catalog and pull, they do not reveal  how each shot was taken. To understand shooting performance in detail, someone must watch the film and note where in the pool the shot came from, what type of shot it was, how much defensive pressure the shooter faced, and where it was aimed. Doing this one game film at a time is time consuming and difficult when finding patterns across various games.
+
+For my capstone, I built a shot-level dataset from the basic Sportscode data, along with an interactive Shiny dashboard to explore it. The dataset covers roughly 500 shot attempts through 18 games in PPWWP’s 2026 season, allowing users to evaluate shooting performance from several lenses. This project is not meant to find a single factor that drives shooting percentage. Rather, it is intended to organize the data so coaches and players are able to easily find patterns and determine shooting trends on their own.
+
+# Background and Data Context
+
+Pomona-Pitzer Women’s Water Polo uses Hudl Sportscode, a sport-performance platform, to tag events in a game. Tagged events can be any note-worthy moment or period of time in a game. For example, some tagged events can be shot attempts, goals, exclusions, substituted players, and possessions. These tags let coaches return to specific plays or moments without rewatching a full game. However, even when someone is willing to go back and observe these clips, there is no system for recording their observations. And because the Sportscode data is built around individual tagged events, it only captures minimal information about the shots themselves, making it difficult to build a full shot profile.
+
+A single shot can be represented by several overlapping tags occurring at or around the same time. For example, one tag may identify the shot attempt, while other tags identify the players in the pool, possession situation, or a goal. Looking only at the shot attempt tags therefore does not provide a complete description of what happened. These related events must be matched using their timestamps to understand the full contextual picture. Additionally, tagging is not completely consistent across games. The same type of event could appear under different labels, such as “PP Shot,” “W Shot,” or “D Shot,” depending on how that game was coded. As a result, simply combining the Sportscode exports from multiple games would not create a consistent dataset.
+
+Lastly, the existing tags do not contain all of the information needed for a detailed shooting analysis. Characteristics such as a shooter’s position or zone, shot type, shot preparation, defensive pressure, and shot aimed placement are not consistently recorded in Sportscode. The project therefore began with two separate data problems: the information in Sportscode had to be reorganized into a consistent shot-level structure, and additional shot characteristics had to be collected from the game film.
+
+# Related Work
+
+Prior research shows exactly why additional shot characteristics needed to be added in this analysis, as it was found that shooting performance requires more than counting shot attempts and goals. @canossa2020 examine shooting performance by comparing winning, tying, and losing teams at a world championship, accounting for the shot target, defensive pressure, and man-up advantages. @gullikson2023 use a sample of mostly NCAA Division I games to model goal differentials using shot variables like distance, angle, offensive scenario, and defensive pressure. Together, these studies identify which shot characteristics might be most relevant for a shooting analysis, while also showing why contextual shot variables are valuable in recording performance.
+
+My project uses a comparable shot-level approach to these studies because they also rely on observational information collected from game film. However, my project differs in two ways. First, rather than beginning with raw game film alone, I started with PPWWP’s existing Sportscode data, restructured it into a consistent shot-level format, and supplemented it with additional characteristics that were not already recorded. Second, the goal of my project is to give the team and coaches a structured way to explore data rather than predict which factors result in the best shot.
+
+In addition to these studies, I drew on research about designing sports analytics tools and utilized concepts from @goudsmit2022 who developed a monitoring dashboard emphasizing input from the coaches who would use it. I used this approach for the design of my shot-level dashboard, specifically tailoring the tool to the questions and comparisons the coaching staff were curious about.
+
+# Data
+
+I limited the project sample to one season so that the roster, coaching staff, and style of play remained relatively consistent across games. Although Pomona-Pitzer athletics competes at the NCAA Division III level, the team regularly plays Division I and Division II teams as well. Because opponent strength varies substantially across the schedule, I focused primarily on opponents ranked in the final 2026 Collegiate Water Polo Association (CWPA) Top 25 [@cwpa2026final]. I also included Claremont-Mudd-Scripps (CMS), PPWWP’s main Division III rival, despite CMS being unranked.
+
+The final sample contains 18 games: 14 games against 12 opponents ranked in the final CWPA Top 25 and four games against CMS. Two of the ranked opponents were played twice. Below, you can see the summary statistics of these 18 games.
+
+```{r}
+#| label: tbl-sample
+#| tbl-cap: "Overview of the 18-game analysis sample"
+
+game_level <- shots |>
+  distinct(
+    game_id,
+    opponent,
+    pp_score,
+    opp_score,
+    win_loss,
+    opponent_rank
+  )
+
+sample_summary <- tibble(
+  Measure = c(
+    "All Games",
+    "Games Won",
+    "Games Lost",
+    "Games vs. Final CWPA Top 25 Opponents",
+    "Games vs. Uranked Opponents (CMS)",
+    "Shot Attempts",
+    "All Goals",
+    "Official Goals"
+  ),
+  Count = c(
+    n_distinct(game_level$game_id),
+    sum(game_level$win_loss == "W"),
+    sum(game_level$win_loss == "L"),
+    sum(!is.na(game_level$opponent_rank)),
+    sum(is.na(game_level$opponent_rank)),
+    nrow(shots),
+    sum(shots$goal, na.rm = TRUE),
+    sum(shots$official_goal, na.rm = TRUE)
+  )
+)
+
+kable(
+  sample_summary,
+  align = c("l", "r")
+)
+```
+
+There are two goal measures in the final dataset. The variable `goal` records whether the shot entered the cage, while `official_goal` records whether that goal counted toward the official box score. There were 3 instances where a referee made a delayed call resulting in a goal to not count. Because the purpose of the project is also to evaluate whether a shot itself was successful, I kept both measures. One variable records whether the ball entered the cage, while another records whether the goal officially counted in the resulting box score. Official game scores and season statistics were checked against the Pomona-Pitzer Athletics schedule and statistics pages [@sagehens2026stats; @sagehens2026schedule].
+
+### Raw Data Source
+
+For each game in the sample, I had access to the corresponding game film and exported CSV files from Sportscode. The Sportscode file contains the full game timeline of events that have already been tagged by a coach or player. Each tagged event includes a label describing what the tag is for, the start time, and the end time of the tagged clip. The Sportscode files contain information already recorded by the tagger, such as shot attempts, goals, player substitutions, exclusions, and penalties. The corresponding game film provides a second source of unrecorded information for shot characteristics or contextual details that were not included in the tags. Together, the Sportscode files and game videos formed the raw data used to construct the final dataset.
+
+## Data Processing and Manual Coding
+
+Transforming the raw Sportscode files and game film into an organized and usable shot-level dataset required two steps. First, I restructured the existing Sportscode tags so that events happening at the same time of the shot attempt were matched and combined into one observation. Second, I manually coded important shot characteristics that were not readily available in Sportscode.
+
+### Restructuring the Sportscode Data
+
+The raw Sportscode files were organized by tagged event, meaning each row represented one singular coded event rather than one complete shot attempt. Rows could be overlapping events without you noticing as they were all separated rows. I began the restructuring process by identifying every PPWWP shot attempt in each game and using those shots as the base observations for the new dataset. Using the timing of each shot, I was able to identify other Sportscode events that occurred at or around the same point in the game. These could include information about which players were in, possession situation, or whether the shot resulted in a goal. Matching these related events allowed information that had originally been stored across several separate tags to be combined into one row for each shot attempt.
+
+I also had to account for differences in how games were coded. The same event was not always given the same label across files. For example, a PPWWP goal could appear as “PP GOAL,” “W goal,” or “D Goal” depending on the game. I standardized these labels into consistent categories so that the data from all 18 games could be combined easily. After this step, each individual game had its own shot-level dataset where one row represented one PPWWP shot attempt and the already available Sportscode information had been attached to that unique shot attempt.
+
+### Manual Coding from Game Film
+
+Even after restructuring and organizing the Sportscode data, several important shot characteristics were still missing. To collect this information, I created a separate coding spreadsheet and reviewed the corresponding clip of game film for each shot. Because each shot already had a start time from Sportscode, I was able to move directly to the correct part of the video instead of searching for the shot through the full game. Every shot had manually created and entered variables such as shot zone, shot type, shot preparation, defensive pressure, target location, and whether the shot was taken near-side or cross-cage. I also included more specific variables, such as center moves and post shots, when they applied to the particular offensive situation.
+
+To keep the coding as consistent as possible, I created and used the same set of allowed entered values for each variable. To avoid blindly guessing a value when I could not determine a characteristic from the video, I used “Unsure” as an inputted value. Similarly, when a variable did not apply to the shot situation, I used “N/A.”
+
+After finishing the manual coding, I matched the Sportscode data to the manual data using the shot identifiers. I then combined the 18 game-level datasets into one final dataset of 502 observations. Each row represents one PPWWP shot attempt and contains game information, shot context, manually coded shot characteristics, and shot outcome.
+
+@tbl-shot-example shows a small portion of the resulting dataset. The purpose of the table is not to display every variable, but to show an example of the final structure: one row now represents one complete PPWWP shot attempt.
+
+```{r}
+#| label: tbl-shot-example
+#| tbl-cap: "Example of the final shot-level dataset"
+
+shot_example <- shots |>
+  select(
+    game_id,
+    opponent,
+    shooter,
+    advantage,
+    shot_zone,
+    shot_type,
+    defense,
+    cage_side,
+    result,
+    goal
+  ) |>
+  slice_head(n = 6) |>
+  mutate(
+    goal = if_else(goal == 1, "Yes", "No")
+  ) |>
+  rename(
+    Game = game_id,
+    Opponent = opponent,
+    Player = shooter,
+    Situation = advantage,
+    `Shot Zone` = shot_zone,
+    `Shot Type` = shot_type,
+    Defense = defense,
+    `Cage Side` = cage_side,
+    Result = result,
+    Goal = goal
+  )
+
+kable(
+  shot_example,
+  align = "l"
+)
+```
+
+# Dashboard Design and Analysis
+
+Using the combined shot-level data set of 502 shots, I built an interactive visual dashboard in R Shiny, allowing coaches and players to explore the data without needing to work directly in R. The dashboard was designed around questions that came up in conversations with the coaching staff, such as whether shooting performance changes between wins and losses, against different levels of opponents, or under different shooting conditions.
+
+The Game Analysis tab allows users to observe and explore shooting performance through comparing groups of games. Users can look at all games, wins, losses, or games within a selected score differential. From there, they can filter shots by characteristics such as player, game situation, shot zone, shot type, shot preparation, defensive pressure, and shot direction. Rather than showing only one overall shooting percentage, the page allows users to break the selected shots into categories and compare resulting shooting percentages.
+
+The Opponent Analysis tab looks at shooting performance against different levels of competition. Users can compare all opponents, Top 10 teams, teams ranked 11–25, unranked opponents, or an individual opponent. This was important because the sample varying difficulties of opponents with different styles of play, and combining every opponent into one overall number could hide these differences.
+
+The dashboard also allows users to choose between two definitions of a goal. “All Goals” counts any shot that entered the cage, while “Official Goals” only counts goals that remained in the final score. I included both because the project is interested in the success of the shot itself, but coaches may want the statistics to match official box scores as well.
+
+Another design choice was to display the number of goals and shot attempts alongside each shooting percentage. This gives transparency and context for percentages with less shot attempts. A category with a high shooting percentage based on only a few attempts should not necessarily be interpreted the same way as one based on a much larger sample of shots. Finally, the dashboard includes the full shot-level dataset, a home page describing the background of the data used, and reference pages explaining the shot zones and coding categories. The goal was not to produce one fixed set of findings, but to give coaches and players a way to ask their own questions and explore how different game situations, opponents, and shot conditions relate to shooting performance.
+
+**Dashboard:** [PPWWP Shot Analysis Dashboard](https://01a27b82-7323-8a66-0c21-8e81ffe38bab.share.connect.posit.cloud)
+
+# Results and Findings
+
+The final dataset contains 502 PPWWP shot attempts across the 18 selected games. Of these shots, 150 entered the cage, giving an overall shooting percentage of 29.9%. Of the 147 official shots counted in box scores, the official shooting percentage was 29.3%. For comparison, PPWWP’s shooting percentage across the full 2026 season was 41.5%. The lower percentage in this sample is not especially surprising considering the 18 games were intentionally selected to include mostly nationally ranked opponents and CMS rather than the full range of teams on PPWWP’s schedule.
+
+### Shot Type and Shooting Success
+
+One of the clearest patterns in the data was the difference between shot types. @tbl-shot-type shows the number of attempts, goals, and shooting percentage for direct, skip, and lob shots across the full 18-game sample.
+
+```{r}
+#| label: tbl-shot-type
+#| tbl-cap: "Shooting percentage and shot type across (All 18 Games)"
+
+shot_type_summary <- shots |>
+  filter(
+    shot_type %in% c("Direct", "Skip", "Lob")
+  ) |>
+  group_by(shot_type) |>
+  summarise(
+    Shots = n(),
+    Goals = sum(goal, na.rm = TRUE),
+    `Shooting Percentage` = Goals / Shots,
+    .groups = "drop"
+  ) |>
+  arrange(desc(`Shooting Percentage`)) |>
+  mutate(
+    `Shooting Percentage` = paste0(
+      round(`Shooting Percentage` * 100, 1),
+      "%"
+    )
+  ) |>
+  rename(
+    `Shot Type` = shot_type
+  )
+
+kable(
+  shot_type_summary,
+  align = c("l", "r", "r", "r")
+)
+```
+
+Across the 15 losses, PPWWP scored 42 of the 104 skip shots, or 40.4%, compared with 70 of the 291 direct shots, or 24.1%. This difference was not simply the result of penalty shots, which are more likely to score, due to absent defenders, and are usually taken as direct shots. After removing penalties, skip shots were still converted at 34.9%, compared with 24.3% for direct shots.
+
+The pattern also remained when losses were separated by final score differential. @fig-margin shows that both shot types became less successful in larger losses, but direct-shot efficiency fell more sharply.
+
+```{r}
+#| label: fig-margin
+#| fig-cap: "Skip and direct shooting percentages and score differential margin"
+#| fig-width: 7
+#| fig-height: 4.5
+
+loss_by_margin <- shots |>
+  filter(
+    win_loss == "L",
+    shot_type %in% c("Skip", "Direct")
+  ) |>
+  mutate(
+    loss_group = case_when(
+      game_margin <= 4 ~ "1–4 goals",
+      game_margin <= 7 ~ "5–7 goals",
+      TRUE ~ "8+ goals"
+    ),
+    loss_group = factor(
+      loss_group,
+      levels = c("1–4 goals", "5–7 goals", "8+ goals")
+    )
+  ) |>
+  group_by(
+    loss_group,
+    shot_type
+  ) |>
+  summarise(
+    shots = n(),
+    goals = sum(goal, na.rm = TRUE),
+    shooting_pct = goals / shots,
+    .groups = "drop"
+  )
+
+ggplot(
+  loss_by_margin,
+  aes(
+    x = loss_group,
+    y = shooting_pct * 100,
+    fill = shot_type
+  )
+) +
+  geom_col(
+    position = position_dodge(width = 0.8),
+    width = 0.7
+  ) +
+  geom_text(
+    aes(
+      label = paste0(
+        round(shooting_pct * 100, 1),
+        "%\n",
+        goals,
+        "/",
+        shots
+      )
+    ),
+    position = position_dodge(width = 0.8),
+    vjust = -0.25,
+    size = 3.3
+  ) +
+  labs(
+    x = "Loss margin",
+    y = "Shooting percentage",
+    fill = "Shot type"
+  ) +
+  scale_y_continuous(
+    limits = c(0, 60),
+    labels = function(x) paste0(x, "%"),
+    expand = expansion(mult = c(0, 0.05))
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(
+    legend.position = "top",
+    panel.grid.minor = element_blank()
+  )
+```
+
+In losses by 1-4 goals, skip shots were converted at 50.0%, compared with 35.3% for direct shots. In losses by 5-7 goals, the percentages were 45.8% and 19.6%, respectively. In losses by 8 or more goals, both percentages declined, but skip shots still scored at a higher rate: 27.5% compared with 14.7% for direct shots. These results do not show that taking a skip shot causes a higher probability of scoring. They suggest, however, that skip-shot success remained relatively stronger than direct-shot success in the more difficult games in this sample.
+
+### Skip-Shot Direction
+
+After seeing the difference between skip and direct shots, I looked more closely at the skip shots themselves. As a water polo player, I expected cross-cage skip shots to perform better than near-side skip shots because shooting across the cage is commonly emphasized by coaches and typically is a more difficult shot to save for a goalkeeper.
+
+However, the initial results did not match that expectation. In losses, near-side skip shots had a higher raw shooting percentage than cross-cage skip shots. However, the aggregate comparison was hiding an important difference in where those shots were taken. @tbl-skip-context shows the overall near-side and cross-cage percentages as well as the Zone 2 breakdown that helped explain the initial result.
+
+```{r}
+#| label: tbl-skip-context
+#| tbl-cap: "Skip-shot direction and Zone 2 (Games Lost)"
+
+skip_loss <- shots |>
+  filter(
+    win_loss == "L",
+    shot_type == "Skip"
+  )
+
+skip_context <- bind_rows(
+  skip_loss |>
+    filter(cage_side == "Near-side") |>
+    summarise(
+      Group = "Near-side skip",
+      Shots = n(),
+      Goals = sum(goal, na.rm = TRUE)
+    ),
+  
+  skip_loss |>
+    filter(cage_side == "Cross-cage") |>
+    summarise(
+      Group = "Cross-cage skip",
+      Shots = n(),
+      Goals = sum(goal, na.rm = TRUE)
+    ),
+  
+  skip_loss |>
+    filter(
+      cage_side == "Cross-cage",
+      shot_zone == "2"
+    ) |>
+    summarise(
+      Group = "Cross-cage skip from Zone 2",
+      Shots = n(),
+      Goals = sum(goal, na.rm = TRUE)
+    ),
+  
+  skip_loss |>
+    filter(
+      cage_side == "Cross-cage",
+      shot_zone != "2"
+    ) |>
+    summarise(
+      Group = "Cross-cage skip excluding Zone 2",
+      Shots = n(),
+      Goals = sum(goal, na.rm = TRUE)
+    ),
+  
+  skip_loss |>
+    filter(
+      cage_side == "Cross-cage",
+      shot_zone == "2",
+      defense == "Dropped Back"
+    ) |>
+    summarise(
+      Group = "Zone 2 cross-cage skip vs. dropped-back defense",
+      Shots = n(),
+      Goals = sum(goal, na.rm = TRUE)
+    )
+) |>
+  mutate(
+    `Shooting Percentage` = paste0(
+      round(Goals / Shots * 100, 1),
+      "%"
+    )
+  )
+
+kable(
+  skip_context,
+  align = c("l", "r", "r", "r")
+)
+```
+
+PPWWP scored on 15 of the 35 near-side skip shots, or 42.9%, compared with 13 of 38 cross-cage skip shots, or 34.2%. Looking only at these percentages alone suggests the opposite of what every coach tells their players, that near-side skips are more successful.
+
+After looking deeper into the data, I found that this initial finding wasn’t telling the whole story. I broke the cross-cage shots down further, showing that the overall percentage was being strongly affected by one particular situation. Of the 38 cross-cage skip shots taken, 16 of them came from Zone 2, and only 3 of those 16 shots resulted in goals, for a shooting percentage of 18.8%. Of the 16 Zone 2 cross-cage skip shots, 15 of the attempts were also taken against a dropped-back defender, and only 2 of those 15 resulted in goals.
+
+When Zone 2 was removed, the shooting percentage for cross-cage skip shots shot up to 45.5%, slightly above the 42.9% shooting percentage for near-side skips. This is an example of why the dashboard is useful beyond simply reporting overall shooting percentages. The initial comparison suggested that cross-cage skips were less successful, but a more detailed breakdown showed that much of the difference was associated with one specific combination of shot zone and defensive situation.
+
+These findings should be interpreted as descriptive patterns rather than causal relationships. The dataset records broad defensive pressure but does not include the exact position of the goalkeeper or shot blocker during the shot. Two shots classified as the same type and direction may therefore represent very different shooting situations. Still, the findings demonstrate how organizing the data at the shot level makes it possible to move from a broad shooting percentage to more specific questions about when and where certain shots are most successful.
+
+# Project Limitations
+
+There are several limitations to this project that affect how the results should be interpreted. Firstly, the 18-game sample does not represent PPWWP’s entire 2026 season. The sample was intentionally selected to focus on nationally ranked opponents and CMS, meaning that it contains a relatively competitive group of opponents. As a result, the shooting percentages in this dataset should not be interpreted as fully representative of PPWWP’s overall season performance. The shooting statistics are more useful for understanding how the team performed against the opponents that were most relevant to the coaching staff.
+
+A second limitation comes from the original Sportscode data. The tags were created during or after games by members of the coaching staff or players and were not always completely consistent across games. The same event could be labeled differently, some tags marked the wrong event, and some tags were slightly misaligned on the game timeline. I standardized these labels and checked questionable cases against game film when possible, but some human error may still remain in the final dataset.
+
+The manually coded variables introduce another source of limitation. Characteristics such as defensive pressure, shot direction, and shot preparation require reviewing game film and visual judgment. I used consistent definitions and included “Unsure” when I could not confidently classify a shot, but some decisions are still subjective. Camera angle and video quality also made it difficult to confidently determine what happened during a shot on more than a few occasions.
+
+Some of the more specific comparisons in the dashboard are also based on relatively small numbers of shots. A high shooting percentage based on only a few attempts can change substantially with one additional goal or miss. For transparency, the dashboard displays the number of goals and attempts alongside the percentages.
+
+Finally, the dataset does not contain every variable that may influence whether a shot is successful. In particular, it does not record the exact position of the goalkeeper, the position of shot blockers, how far away from the goal the shooter was, whether a shot-blocker’s arm was in the shooting lane, or where the previous pass came from. These details might be helpful in explaining why two shots with the same zone, type, and direction produce different outcomes. Adding these variables in future iterations of the dataset could make it possible to better distinguish between shot selection and shot execution.
+
+Because of these limitations, the results from this project should be interpreted as descriptive rather than causal. The dashboard can identify patterns and situations worth looking into further, but it cannot determine that a particular shot characteristic directly causes a higher probability of scoring.
+
+# Ethical Considerations
+
+The ethical considerations for this project are relatively minimal. Games are typically streamed and recorded on FloSports, allowing anyone with a subscription to watch live or the recorded game. Although I used roster numbers to hide players’ identities, players’ information, including their name and roster numbers, are available on the Sagehens’s Athletics website. The project only focuses on athletic performance and does not include private information such as medical, academic, or other personal data.
+
+However, the final dataset contains more detailed player-level performance information than is typically shown in a box score. Because the dashboard allows users to filter shots by player, individual shooting percentages could be interpreted without considering the shooting context. For this reason, player-level results should be treated as descriptive information rather than as a ranking tool for individual players.
+
+There is also a distinction between information that is publicly visible in game footage and the team’s internal Sportscode data. Although much of the underlying information could be recreated by watching publicly available games, the Sportscode files themselves were provided by the PPWWP coaching staff for this project. I therefore limited the project to information necessary for the analysis and avoided including unrelated team information from the original files.
+
+Overall, the goal of the dashboard is to help players and coaches identify shooting patterns rather than evaluate or rank individual players. Results should be interpreted in the context of game situation, opponent, and shot characteristics rather than being used as a standalone measure of player performance.
+
+# Conclusion
+
+This project began with a practical problem: PPWWP has a large amount of collected information through Sportscode and game film, but that information was difficult to analyze across games. By reorganizing the existing Sportscode tags, manually coding additional shot variables and characteristics, and combining the information into a singular shot-level dataset, I created a structure that makes a detailed shooting analysis possible. The final Shiny dashboard turns that dataset into a tool that coaches and players can use without needing to work directly in R.
+
+The results also showed why looking beyond basic shot and goal counts can be useful. Shooting success varied across shot types, game situations, shot zones, and defensive situations. In particular, skip shots remained relatively effective compared with direct shots in games PPWWP lost. Looking deeper into skip-shot aimed locations also revealed how an aggregated percentage can hide important differences in the data. The lower success rate of cross-cage skips was heavily influenced by Zone 2 shots and shot-blockers, demonstrating the value of breaking general results into more specific situations.
+
+The goal of this project was not to identify the best shot or claim that a particular variable drives goals. Instead, it was to create a reusable way to organize the team’s existing information and ask more specific questions about shooting performance. Future versions of the dataset could include additional context such as goalkeeper position, shot-blocker location, and the direction of the previous pass. The same workflow could also be extended to future PPWWP seasons. Ultimately, the project shows how organizing existing performance data at a more detailed level can make that information more useful and easier to explore for coaches and players.
+
+## References {#refs}

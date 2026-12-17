@@ -1,3 +1,7 @@
+data/raw/
+video/
+SportsCode User Data/
+
 *.xlsx
 *.numbers
 
@@ -14,11 +18,4 @@ Project Draft_files/
 
 GM10 - PPvsSJSU/
 GM1_PPvsUCSD_manual_V1/
-GM1_PPvsUCSD_final/
-video/
-SportsCode User Data/
-data/*
-!data/processed/
-data/processed/*
-!data/processed/ppwwp_shots_2026.csv
-!data/processed/ppwwp_shots_2026.rds
+
